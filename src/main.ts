@@ -1,6 +1,7 @@
 import './styles.css';
-import { PARAMS, MAX_EDITS, WIN_MATCH, type Params, type Tile, zeros, eff, judge, isWin, fmt, randomScramble } from './params';
+import { PARAMS, MAX_EDITS, WIN_MATCH, type Key, type Params, type Tile, zeros, eff, judge, isWin, fmt, randomScramble } from './params';
 import { Renderer } from './renderer';
+import { Zoom } from './zoom';
 import { matchScore, sampleImage } from './pipeline';
 import { loadProgress, saveProgress, loadStats, recordResult, getFlag, setFlag } from './storage';
 
@@ -13,6 +14,8 @@ interface Photo {
   license: string;
   licenseUrl?: string;
   sourceUrl?: string;
+  /** Camera, lens and settings from the file's EXIF. Any field can be missing. */
+  exif?: { camera?: string; lens?: string; focal?: string; aperture?: string; shutter?: string; iso?: string };
 }
 interface Puzzle { no: number; date: string; photo: Photo; scramble: Params }
 interface Schedule { launch: string; puzzles: Puzzle[] }
@@ -35,6 +38,7 @@ interface State {
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 const view = $<HTMLCanvasElement>('view');
 let renderer: Renderer;
+let zoom: Zoom;
 let S: State | null = null;
 let schedule: Schedule | null = null;
 let pool: Photo[] = [];
@@ -78,6 +82,7 @@ async function begin(mode: Mode, no: number, photo: Photo, scr: Params): Promise
   if (token !== loadToken) return; // a newer puzzle was requested meanwhile
   const w = img.naturalWidth, h = img.naturalHeight;
   renderer.setImage(img, w, h);
+  zoom.reset();
   $<HTMLImageElement>('refImg').src = photo.src;
   S = { mode, no, photo, sample: sampleImage(img, w, h), scr, sl: zeros(), guesses: [], done: false, won: false, fresh: false };
   if (mode === 'daily') restoreDaily();
@@ -180,18 +185,44 @@ function positionDivider(split: number): void {
 /* ---------- rendering the UI ---------- */
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 
+/** A slider value as shown on a tile: signed, no unit. */
+const tileValue = (p: (typeof PARAMS)[number], v: number): string => fmt(p, v).replace(/ [A-Za-z]+$/, '');
+
 function renderBoard(): void {
   if (!S) return;
   let html = `<div class="brow">${PARAMS.map(p => `<span class="bhead">${p.short}</span>`).join('')}<span class="bhead" style="text-align:right">Match</span></div>`;
   for (let r = 0; r < MAX_EDITS; r++) {
     const g = S.guesses[r];
-    const pop = g && S.fresh && r === S.guesses.length - 1;
-    html += `<div class="brow">${PARAMS.map((p, i) => g
-      ? `<span class="tile ${g.tiles[i].state}${pop ? ' pop' : ''}" style="animation-delay:${i * 90}ms" title="${p.label}: ${g.tiles[i].hint}" aria-label="${p.label}: ${g.tiles[i].hint}">${g.tiles[i].arrow}</span>`
-      : '<span class="tile" aria-hidden="true"></span>').join('')}<span class="bscore">${g ? g.score + '%' : ''}</span></div>`;
+    if (!g) {
+      html += `<div class="brow">${PARAMS.map(() => '<span class="tile" aria-hidden="true"></span>').join('')}<span class="bscore"></span></div>`;
+      continue;
+    }
+    const pop = S.fresh && r === S.guesses.length - 1;
+    const tiles = PARAMS.map((p, i) => {
+      const t = g.tiles[i];
+      const label = `${p.label} ${fmt(p, g.sl[p.key])}: ${t.hint}`;
+      return `<span class="tile ${t.state}${pop ? ' pop' : ''}" style="animation-delay:${i * 90}ms" title="${label}" aria-label="${label}"><b>${t.arrow}</b><small>${tileValue(p, g.sl[p.key])}</small></span>`;
+    }).join('');
+    const score = `<span class="bscore">${g.score}%</span>`;
+    // While playing, a past edit can be loaded back into the sliders.
+    html += S.done
+      ? `<div class="brow">${tiles}${score}</div>`
+      : `<button type="button" class="brow pick" data-row="${r}" title="Load edit ${r + 1} back into the sliders">${tiles}${score}</button>`;
   }
   $('board').innerHTML = html;
   S.fresh = false;
+}
+
+/** Put an earlier edit's slider values back, so the photo shows how that edit looked. */
+function loadEdit(row: number): void {
+  if (!S || S.done) return;
+  const g = S.guesses[row];
+  if (!g) return;
+  S.sl = { ...g.sl };
+  syncSliders();
+  schedule_draw();
+  saveDaily();
+  toast(`Edit ${row + 1} loaded into the sliders`);
 }
 
 function renderChips(): void {
@@ -219,7 +250,17 @@ function renderCredit(): void {
     a.href = href; a.textContent = text; a.target = '_blank'; a.rel = 'noopener';
     return a;
   };
-  el.append('Photo: ', link(p.title, p.sourceUrl), ` by ${p.author} · `, link(p.license, p.licenseUrl), ' · via Wikimedia Commons');
+  // The source page shows the original, so today's photo only links to it once the puzzle is over.
+  const reveal = S.done || S.mode === 'practice';
+  el.append('Photo: ', link(p.title, reveal ? p.sourceUrl : undefined), ` by ${p.author} · `, link(p.license, p.licenseUrl), ' · via Wikimedia Commons');
+  const x = p.exif;
+  if (!x) return;
+  const parts = [x.camera, x.lens, x.focal, x.aperture, x.shutter, x.iso].filter(Boolean);
+  if (!parts.length) return;
+  const gear = document.createElement('span');
+  gear.className = 'gear';
+  gear.textContent = (x.camera ? 'Shot on ' : '') + parts.join(' · ');
+  el.append(gear);
 }
 
 function renderAll(): void {
@@ -234,6 +275,7 @@ function renderAll(): void {
   $<HTMLButtonElement>('submitBtn').disabled = S.done;
   $<HTMLButtonElement>('resetBtn').disabled = S.done;
   $('holdBtn').hidden = S.done;
+  $('loadHint').hidden = S.done || S.guesses.length === 0;
   for (const id of ['compareWrap', 'labL', 'labR', 'divider']) $(id).hidden = !S.done;
   $('tools').hidden = daily;
   $('ref').hidden = !(S.mode === 'practice' && showRef && !S.done);
@@ -266,23 +308,45 @@ function renderResult(): void {
     <div class="bigscore"><b>${last.score}%</b> match to the original</div>
     <ul class="breakdown">${rows}</ul>
     ${stats}
-    <textarea class="share" id="shareText" rows="${S.guesses.length + 1}" readonly aria-label="Your result to share"></textarea>
+    <textarea class="share" id="shareText" rows="${PARAMS.length + 3}" readonly aria-label="Your result to share"></textarea>
     <div class="actions">
       <button type="button" class="btn primary" id="copyBtn">Copy result</button>
       <button type="button" class="btn" id="nextBtn">${S.mode === 'practice' ? 'New photo' : 'Practice'}</button>
     </div>`;
-  $<HTMLTextAreaElement>('shareText').value = shareText();
+  const ta = $<HTMLTextAreaElement>('shareText');
+  ta.value = shareText();
+  ta.style.height = `${ta.scrollHeight + 2}px`; // emoji rows are taller than text rows
   $('copyBtn').onclick = copyShare;
   $('nextBtn').onclick = () => (S!.mode === 'practice' ? startPractice() : Promise.resolve(setMode('practice'))).catch(showError);
 }
 
+/** Where shared results point people. */
+const SITE_URL = 'https://edit-le.vercel.app';
+
+// The shared result reads like a contact sheet: a histogram of the match score per edit,
+// then one row per slider with a dot per edit. It never shows which way a slider was off.
+const SHARE_BARS = '▁▂▃▄▅▆▇█';
+const SHARE_ICON: Record<Key, string> = { exposure: '☀️', contrast: '🌗', temp: '🌡️', sat: '🎨' };
+const SHARE_DOT = { hit: '🟢', near: '🟡', far: '⚪' } as const;
+
+/** A full bar means the edit reached the win line. */
+function shareBar(score: number): string {
+  if (score >= WIN_MATCH) return SHARE_BARS[7];
+  return SHARE_BARS[Math.max(0, Math.min(6, Math.floor((score / WIN_MATCH) * 7)))];
+}
+
 function shareText(): string {
   if (!S) return '';
-  const last = S.guesses[S.guesses.length - 1];
+  const guesses = S.guesses;
+  const last = guesses[guesses.length - 1];
   const head = S.mode === 'daily' ? `edit.le #${S.no}` : 'edit.le practice';
-  const em = { hit: '🟩', near: '🟨', far: '⬜' } as const;
-  return `${head}  ${S.won ? S.guesses.length : 'X'}/${MAX_EDITS} · ${last.score}% match\n`
-    + S.guesses.map(g => g.tiles.map(t => em[t.state]).join('')).join('\n');
+  const rows = PARAMS.map((p, i) => `${SHARE_ICON[p.key]} ${guesses.map(g => SHARE_DOT[g.tiles[i].state]).join('')}`);
+  return [
+    `📷 ${head} · ${S.won ? guesses.length : 'X'}/${MAX_EDITS}`,
+    `${guesses.map(g => shareBar(g.score)).join('')} ${last.score}% match`,
+    ...rows,
+    SITE_URL,
+  ].join('\n');
 }
 
 function copyShare(): void {
@@ -369,6 +433,10 @@ function wire(): void {
   $('newBtn').onclick = () => startPractice().catch(showError);
   $<HTMLInputElement>('showRef').onchange = e => { showRef = (e.target as HTMLInputElement).checked; renderAll(); };
   $('compare').addEventListener('input', schedule_draw);
+  $('board').addEventListener('click', ev => {
+    const row = (ev.target as HTMLElement).closest<HTMLElement>('[data-row]');
+    if (row) loadEdit(Number(row.dataset.row));
+  });
   $<HTMLInputElement>('upload').addEventListener('change', e => {
     const input = e.target as HTMLInputElement;
     const f = input.files?.[0];
@@ -383,14 +451,24 @@ function wire(): void {
   hb.addEventListener('keydown', e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); hold(true); } });
   hb.addEventListener('keyup', () => hold(false));
 
-  // Drag across the photo to move the comparison divider after the round.
+  // Click or tap the photo to zoom in on that spot; drag to pan; the button does the same for keyboards.
+  const zoomBtn = $('zoomBtn');
+  zoom = new Zoom(view, v => {
+    renderer.setView(v.x, v.y, v.zoom);
+    zoomBtn.textContent = zoom.zoomed ? `Zoom out (${v.zoom.toFixed(1)}×)` : 'Zoom in';
+    zoomBtn.setAttribute('aria-pressed', String(zoom.zoomed));
+    schedule_draw();
+  });
+  zoomBtn.addEventListener('click', () => zoom.toggle());
+
+  // After the round, drag across the photo to move the comparison divider (while zoomed, drag pans instead).
   const moveSplit = (e: PointerEvent) => {
     const r = view.getBoundingClientRect();
     $<HTMLInputElement>('compare').value = String(Math.round(Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * 100));
     schedule_draw();
   };
-  view.addEventListener('pointerdown', e => { if (S?.done) { view.setPointerCapture(e.pointerId); moveSplit(e); } });
-  view.addEventListener('pointermove', e => { if (S?.done && e.buttons & 1) moveSplit(e); });
+  view.addEventListener('pointerdown', e => { if (S?.done && !zoom.zoomed) view.setPointerCapture(e.pointerId); });
+  view.addEventListener('pointermove', e => { if (S?.done && !zoom.zoomed && e.buttons & 1) moveSplit(e); });
 
   // Instructions start open on a first visit and stay collapsed once the player has seen them.
   const howto = $<HTMLDetailsElement>('howto');
@@ -413,4 +491,4 @@ try {
 }
 
 // Handy in the browser console while tuning.
-Object.assign(window, { __editle: { state: () => S } });
+Object.assign(window, { __editle: { state: () => S, view: () => zoom.get() } });

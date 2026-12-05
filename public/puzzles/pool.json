@@ -6,7 +6,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalian_Liaoning_China_Homemade-Jiaotze-01.jpg",
-  "src": "/photos/42739819.jpg"
+  "src": "/photos/42739819.jpg",
+  "exif": {
+   "camera": "Sony DSLR-A700",
+   "focal": "40mm",
+   "aperture": "f/5.6",
+   "shutter": "1/125s",
+   "iso": "ISO 800"
+  }
  },
  {
   "id": "91642554",
@@ -15,7 +22,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almond_tofu_June_2020.jpg",
-  "src": "/photos/91642554.jpg"
+  "src": "/photos/91642554.jpg",
+  "exif": {
+   "camera": "Nikon D750",
+   "focal": "105mm",
+   "aperture": "f/16",
+   "shutter": "1/4s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "37455369",
@@ -24,7 +38,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Gagra,_Pla%C5%BCa_(10).jpg",
-  "src": "/photos/37455369.jpg"
+  "src": "/photos/37455369.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "31mm",
+   "aperture": "f/8",
+   "shutter": "1/125s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "71019999",
@@ -33,7 +54,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3564.jpg",
-  "src": "/photos/71019999.jpg"
+  "src": "/photos/71019999.jpg",
+  "exif": {
+   "camera": "Canon EOS 70D",
+   "lens": "EF-S60mm f/2.8 Macro USM",
+   "focal": "60mm",
+   "aperture": "f/18",
+   "shutter": "1/4s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "65175348",
@@ -42,7 +71,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Children_playing_at_sunset_on_a_Mekong_bank_in_Si_Phan_Don.jpg",
-  "src": "/photos/65175348.jpg"
+  "src": "/photos/65175348.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-70mm f/2.8L II USM",
+   "focal": "44mm",
+   "aperture": "f/8",
+   "shutter": "1/200s",
+   "iso": "ISO 320"
+  }
  },
  {
   "id": "28213883",
@@ -51,7 +88,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barrou_Neighbourhood,_%C3%89tang_de_Thau,_S%C3%A8te_01.jpg",
-  "src": "/photos/28213883.jpg"
+  "src": "/photos/28213883.jpg",
+  "exif": {
+   "camera": "Nikon D600",
+   "lens": "70-200mm f/2.8",
+   "focal": "95mm",
+   "aperture": "f/7.1",
+   "shutter": "1/200s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "38284768",
@@ -60,7 +105,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Reliktowy_Park_Narodowy_Rica,_Widok_na_jezioro_Rica_od_strony_po%C5%82udniowo-zachodniej_(06).jpg",
-  "src": "/photos/38284768.jpg"
+  "src": "/photos/38284768.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "19mm",
+   "aperture": "f/8",
+   "shutter": "1/160s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "37455405",
@@ -69,7 +121,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Gagra,_Pla%C5%BCa_(11).jpg",
-  "src": "/photos/37455405.jpg"
+  "src": "/photos/37455405.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "17mm",
+   "aperture": "f/8",
+   "shutter": "1/160s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "90843680",
@@ -78,7 +137,14 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_abundance_of_trees_surrounding_Sj%C3%A1bttjakj%C3%A1vrre_(DSCF2599).jpg",
-  "src": "/photos/90843680.jpg"
+  "src": "/photos/90843680.jpg",
+  "exif": {
+   "camera": "Fujifilm X-T1",
+   "focal": "37mm",
+   "aperture": "f/11",
+   "shutter": "1/210s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "76243962",
@@ -87,7 +153,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mirounga_angustirostris_calling_1_edit.jpg",
-  "src": "/photos/76243962.jpg"
+  "src": "/photos/76243962.jpg",
+  "exif": {
+   "camera": "Canon EOS 750D",
+   "focal": "260mm",
+   "aperture": "f/10",
+   "shutter": "1/500s",
+   "iso": "ISO 1600"
+  }
  },
  {
   "id": "44746332",
@@ -96,7 +169,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afternoon_at_Tennfjorden,_Raftsundet,_Hinn%C3%B8ya,_Norway,_2015_September.jpg",
-  "src": "/photos/44746332.jpg"
+  "src": "/photos/44746332.jpg",
+  "exif": {
+   "camera": "Canon EOS 7D",
+   "lens": "EF-S15-85mm f/3.5-5.6 IS USM",
+   "focal": "16mm",
+   "aperture": "f/7.1",
+   "shutter": "1/800s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "42461887",
@@ -105,7 +186,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buckow_Maerkische_Schweiz_08-2015_img5.jpg",
-  "src": "/photos/42461887.jpg"
+  "src": "/photos/42461887.jpg",
+  "exif": {
+   "camera": "Canon EOS 7D Mark II",
+   "lens": "17-50mm",
+   "focal": "28mm",
+   "aperture": "f/7.1",
+   "shutter": "1/200s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "48324335",
@@ -114,7 +203,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Oedlerteich_--_2016_--_1932.jpg",
-  "src": "/photos/48324335.jpg"
+  "src": "/photos/48324335.jpg",
+  "exif": {
+   "camera": "Canon EOS 70D",
+   "lens": "EF-S15-85mm f/3.5-5.6 IS USM",
+   "focal": "15mm",
+   "aperture": "f/11",
+   "shutter": "1/320s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "36289002",
@@ -123,7 +220,15 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_boats,_morning,_Beach,_Rincon_de_la_Victoria,_Andalusia,_Spain.jpg",
-  "src": "/photos/36289002.jpg"
+  "src": "/photos/36289002.jpg",
+  "exif": {
+   "camera": "Sony DSLR-A550",
+   "lens": "18-250mm F3.5-6.3",
+   "focal": "30mm",
+   "aperture": "f/10",
+   "shutter": "1/200s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "2799667",
@@ -141,7 +246,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Klagenfurt_Viktring_Quellenstrasse_Strom-Verbundnetz_13022010_1580.jpg",
-  "src": "/photos/40924367.jpg"
+  "src": "/photos/40924367.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "lens": "70-200mm f/2.8",
+   "focal": "102mm",
+   "aperture": "f/7.1",
+   "shutter": "1/400s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "83931133",
@@ -150,7 +263,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Food_in_Abuja_02.jpg",
-  "src": "/photos/83931133.jpg"
+  "src": "/photos/83931133.jpg",
+  "exif": {
+   "camera": "Panasonic DMC-FZ1000",
+   "focal": "46mm",
+   "aperture": "f/3.9",
+   "shutter": "1/15s",
+   "iso": "ISO 1600"
+  }
  },
  {
   "id": "58522411",
@@ -159,7 +279,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Long_Spit_Sea_of_Azov2.jpg",
-  "src": "/photos/58522411.jpg"
+  "src": "/photos/58522411.jpg",
+  "exif": {
+   "camera": "Canon EOS 450D",
+   "lens": "EF-S10-22mm f/3.5-4.5 USM",
+   "focal": "10mm",
+   "aperture": "f/9",
+   "shutter": "1/250s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "91499534",
@@ -168,7 +296,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%BArcuma_(Curcuma_longa)_molida,_2020-06-23,_DD_16-24_FS.jpg",
-  "src": "/photos/91499534.jpg"
+  "src": "/photos/91499534.jpg",
+  "exif": {
+   "camera": "Canon EOS 5DS R",
+   "lens": "MP-E65mm f/2.8 1-5x Macro Photo",
+   "focal": "65mm",
+   "aperture": "f/6.3",
+   "shutter": "1s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "37447939",
@@ -177,7 +313,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Gagra,_Pla%C5%BCa_(02).jpg",
-  "src": "/photos/37447939.jpg"
+  "src": "/photos/37447939.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "20mm",
+   "aperture": "f/8",
+   "shutter": "1/160s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "36998054",
@@ -186,7 +329,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011_Dubrownik,_Widok_na_morze_z_tarasu_widokowego_(01).jpg",
-  "src": "/photos/36998054.jpg"
+  "src": "/photos/36998054.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "27mm",
+   "aperture": "f/9",
+   "shutter": "1/125s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "63280502",
@@ -195,7 +345,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merisk_-_Eurasian_oystercatcher_-_Haematopus_ostralegus_(1)_copy.jpg",
-  "src": "/photos/63280502.jpg"
+  "src": "/photos/63280502.jpg",
+  "exif": {
+   "camera": "Nikon D5100",
+   "lens": "50-500mm f/4.5-6.3",
+   "focal": "500mm",
+   "aperture": "f/6.3",
+   "shutter": "1/800s",
+   "iso": "ISO 320"
+  }
  },
  {
   "id": "12655844",
@@ -204,7 +362,12 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eilean_Donan_Castle,_Scotland_-_Jan_2011.jpg",
-  "src": "/photos/12655844.jpg"
+  "src": "/photos/12655844.jpg",
+  "exif": {
+   "aperture": "f/5",
+   "shutter": "1/400s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "40909415",
@@ -213,7 +376,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carls_stoll_Bergslagssafari.jpg",
-  "src": "/photos/40909415.jpg"
+  "src": "/photos/40909415.jpg",
+  "exif": {
+   "camera": "Canon EOS Kiss X4",
+   "lens": "EF24-105mm f/4L IS USM",
+   "focal": "24mm",
+   "aperture": "f/8",
+   "shutter": "20s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "53949567",
@@ -222,7 +393,15 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bourtzi_castle_harbour_Karystos_Euboea_Greece.jpg",
-  "src": "/photos/53949567.jpg"
+  "src": "/photos/53949567.jpg",
+  "exif": {
+   "camera": "Sony ILCE-7",
+   "lens": "FE 24-240mm F3.5-6.3 OSS",
+   "focal": "35mm",
+   "aperture": "f/11",
+   "shutter": "1/50s",
+   "iso": "ISO 80"
+  }
  },
  {
   "id": "37504157",
@@ -231,7 +410,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Gagra,_Pla%C5%BCa_(17).jpg",
-  "src": "/photos/37504157.jpg"
+  "src": "/photos/37504157.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "15mm",
+   "aperture": "f/8",
+   "shutter": "1/160s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "48477085",
@@ -240,7 +426,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Oedlerteich_--_2016_--_1949.jpg",
-  "src": "/photos/48477085.jpg"
+  "src": "/photos/48477085.jpg",
+  "exif": {
+   "camera": "Canon EOS 70D",
+   "lens": "EF-S60mm f/2.8 Macro USM",
+   "focal": "60mm",
+   "aperture": "f/5.6",
+   "shutter": "1/1250s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "33794248",
@@ -249,7 +443,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arman%C3%A7on_Nuits.jpg",
-  "src": "/photos/33794248.jpg"
+  "src": "/photos/33794248.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "lens": "18-105mm f/3.5-5.6",
+   "focal": "18mm",
+   "aperture": "f/10",
+   "shutter": "1/250s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "64188028",
@@ -258,7 +460,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dike_in_Frontignan.jpg",
-  "src": "/photos/64188028.jpg"
+  "src": "/photos/64188028.jpg",
+  "exif": {
+   "camera": "Nikon D810",
+   "lens": "35mm f/1.4",
+   "focal": "35mm",
+   "aperture": "f/16",
+   "shutter": "1.6s",
+   "iso": "ISO 31"
+  }
  },
  {
   "id": "52674572",
@@ -267,7 +477,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belper_Knolle_Gold,_black_support,_WikiCheese_Lausanne.jpg",
-  "src": "/photos/52674572.jpg"
+  "src": "/photos/52674572.jpg",
+  "exif": {
+   "camera": "Nikon D7000",
+   "focal": "56mm",
+   "aperture": "f/9",
+   "shutter": "1/60s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "92184242",
@@ -276,7 +493,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conical_shadow_of_Mount_Nam_Xay_over_green_trees_at_golden_hour,_South-West_view_from_the_top,_Vang_Vieng,_Laos.jpg",
-  "src": "/photos/92184242.jpg"
+  "src": "/photos/92184242.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-70mm f/2.8L II USM",
+   "focal": "24mm",
+   "aperture": "f/8",
+   "shutter": "1/30s",
+   "iso": "ISO 50"
+  }
  },
  {
   "id": "40710866",
@@ -285,7 +510,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gr%C3%B6na_Lund_June_2015.jpg",
-  "src": "/photos/40710866.jpg"
+  "src": "/photos/40710866.jpg",
+  "exif": {
+   "camera": "Nikon D7000",
+   "lens": "16-35mm f/4",
+   "focal": "16mm",
+   "aperture": "f/4.5",
+   "shutter": "1/13s",
+   "iso": "ISO 320"
+  }
  },
  {
   "id": "89764154",
@@ -294,7 +527,14 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akka_massif_seen_along_the_Padjelantaleden_in_Stora_Sj%C3%B6fallet_National_Park_(DSCF0983).jpg",
-  "src": "/photos/89764154.jpg"
+  "src": "/photos/89764154.jpg",
+  "exif": {
+   "camera": "Fujifilm X-T1",
+   "focal": "18mm",
+   "aperture": "f/11",
+   "shutter": "1/180s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "157293798",
@@ -303,7 +543,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano_(70602).jpg",
-  "src": "/photos/157293798.jpg"
+  "src": "/photos/157293798.jpg",
+  "exif": {
+   "camera": "Olympus E-M5MarkII",
+   "lens": "LUMIX G 20/F1.7 II",
+   "focal": "20mm",
+   "aperture": "f/6.3",
+   "shutter": "1/2500s",
+   "iso": "ISO 640"
+  }
  },
  {
   "id": "158157652",
@@ -312,7 +560,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiking_trail_at_N%C3%A1mafjall_Mountain,_Iceland,_20240716_1124_1330.jpg",
-  "src": "/photos/158157652.jpg"
+  "src": "/photos/158157652.jpg",
+  "exif": {
+   "camera": "Nikon D750",
+   "lens": "24-85mm f/2.8-4",
+   "focal": "24mm",
+   "aperture": "f/9",
+   "shutter": "1/400s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "45176938",
@@ -321,7 +577,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bydgoszcz,_Przysta%C5%84_Bydgoszcz,_okna.jpg",
-  "src": "/photos/45176938.jpg"
+  "src": "/photos/45176938.jpg",
+  "exif": {
+   "camera": "Nikon D5100",
+   "focal": "52mm",
+   "aperture": "f/7.1",
+   "shutter": "1/200s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "58884451",
@@ -330,7 +593,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zhu-Ye-Qing-Tea-03.jpg",
-  "src": "/photos/58884451.jpg"
+  "src": "/photos/58884451.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF100mm f/2.8L Macro IS USM",
+   "focal": "100mm",
+   "aperture": "f/11",
+   "shutter": "1/160s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "40283886",
@@ -339,7 +610,13 @@
   "license": "CC BY-SA 3.0 pl",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dolina_Baryczy_1.jpg",
-  "src": "/photos/40283886.jpg"
+  "src": "/photos/40283886.jpg",
+  "exif": {
+   "camera": "Nikon D610",
+   "focal": "70mm",
+   "aperture": "f/22",
+   "shutter": "3s"
+  }
  },
  {
   "id": "62092823",
@@ -348,7 +625,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannele_interior_(12545)s.jpg",
-  "src": "/photos/62092823.jpg"
+  "src": "/photos/62092823.jpg",
+  "exif": {
+   "camera": "Olympus E-PL6",
+   "lens": "OLYMPUS M.60mm F2.8 Macro",
+   "focal": "60mm",
+   "aperture": "f/4",
+   "shutter": "1/15s",
+   "iso": "ISO 250"
+  }
  },
  {
   "id": "40549829",
@@ -366,7 +651,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brighton_MMB_34_West_Pier.jpg",
-  "src": "/photos/45925232.jpg"
+  "src": "/photos/45925232.jpg",
+  "exif": {
+   "camera": "Pentax K-50",
+   "focal": "26mm",
+   "aperture": "f/5.6",
+   "shutter": "1/400s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "84219264",
@@ -375,7 +667,15 @@
   "license": "Public domain",
   "licenseUrl": "",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_on_a_plate_2019_G1.jpg",
-  "src": "/photos/84219264.jpg"
+  "src": "/photos/84219264.jpg",
+  "exif": {
+   "camera": "Canon EOS 750D",
+   "lens": "EF50mm f/1.4 USM",
+   "focal": "50mm",
+   "aperture": "f/10",
+   "shutter": "1/200s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "42817938",
@@ -384,7 +684,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cold_cuts.jpg",
-  "src": "/photos/42817938.jpg"
+  "src": "/photos/42817938.jpg",
+  "exif": {
+   "camera": "Canon EOS 450D",
+   "lens": "EF-S24mm f/2.8 STM",
+   "focal": "24mm",
+   "aperture": "f/9",
+   "shutter": "1.3s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "44728776",
@@ -393,7 +701,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:From_Tennfjorden_towards_Raftsundet,_Hinn%C3%B8ya,_Norway,_2015_September_-_2.jpg",
-  "src": "/photos/44728776.jpg"
+  "src": "/photos/44728776.jpg",
+  "exif": {
+   "camera": "Canon EOS 7D",
+   "lens": "EF-S15-85mm f/3.5-5.6 IS USM",
+   "focal": "24mm",
+   "aperture": "f/8",
+   "shutter": "1/50s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "111710546",
@@ -402,7 +718,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg",
-  "src": "/photos/111710546.jpg"
+  "src": "/photos/111710546.jpg",
+  "exif": {
+   "camera": "Nikon D3500",
+   "lens": "18-55mm f/3.5-5.6",
+   "focal": "18mm",
+   "aperture": "f/8",
+   "shutter": "1/320s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "79018080",
@@ -411,7 +735,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caucasus,_Ingushetia,_%D0%98%D0%BD%D0%B3%D1%83%D1%88%D1%81%D0%BA%D0%B8%D0%B5_%D0%B1%D0%BE%D0%B5%D0%B2%D1%8B%D0%B5_%D0%B8_%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2%D1%8B%D0%B5_%D0%B1%D0%B0%D1%88%D0%BD%D0%B8_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82%D0%B5,_%D0%B3%D0%BE%D1%80%D1%8B_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0.jpg",
-  "src": "/photos/79018080.jpg"
+  "src": "/photos/79018080.jpg",
+  "exif": {
+   "camera": "Canon EOS M3",
+   "lens": "EF-M11-22mm f/4-5.6 IS STM",
+   "focal": "17mm",
+   "aperture": "f/5.6",
+   "shutter": "1/60s",
+   "iso": "ISO 160"
+  }
  },
  {
   "id": "16836009",
@@ -420,7 +752,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guacamole_IMGP1256.jpg",
-  "src": "/photos/16836009.jpg"
+  "src": "/photos/16836009.jpg",
+  "exif": {
+   "camera": "Pentax K20D",
+   "focal": "70mm",
+   "aperture": "f/16",
+   "shutter": "1.5s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "52824006",
@@ -429,7 +768,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norderney,_Nordsee_am_Oststrand_--_2016_--_5167_(bw)_-_2.jpg",
-  "src": "/photos/52824006.jpg"
+  "src": "/photos/52824006.jpg",
+  "exif": {
+   "camera": "Canon EOS 70D",
+   "lens": "EF-S15-85mm f/3.5-5.6 IS USM",
+   "focal": "26mm",
+   "aperture": "f/18",
+   "shutter": "20s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "37455257",
@@ -438,7 +785,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Gagra,_Pla%C5%BCa_(07).jpg",
-  "src": "/photos/37455257.jpg"
+  "src": "/photos/37455257.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "50mm",
+   "aperture": "f/8",
+   "shutter": "1/125s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "102466733",
@@ -447,7 +801,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacific_oyster_from_Brofjorden_on_a_chopping_board_in_Tuntorp.jpg",
-  "src": "/photos/102466733.jpg"
+  "src": "/photos/102466733.jpg",
+  "exif": {
+   "camera": "Panasonic DMC-FZ1000",
+   "focal": "43mm",
+   "aperture": "f/7.1",
+   "shutter": "1/20s",
+   "iso": "ISO 80"
+  }
  },
  {
   "id": "76593731",
@@ -456,7 +817,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wildpark_--_2019_--_3153-9.jpg",
-  "src": "/photos/76593731.jpg"
+  "src": "/photos/76593731.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-105mm f/4L IS II USM",
+   "focal": "24mm",
+   "aperture": "f/9",
+   "shutter": "1/25s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "124751480",
@@ -465,7 +834,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gokyo_Ri_summit,_Gokyo_Lake,_Nepal,_Himalayas.jpg",
-  "src": "/photos/124751480.jpg"
+  "src": "/photos/124751480.jpg",
+  "exif": {
+   "camera": "Olympus E-P1",
+   "lens": "OLYMPUS M.14-42mm F3.5-5.6",
+   "focal": "14mm",
+   "aperture": "f/9",
+   "shutter": "1/400s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "43441305",
@@ -474,7 +851,15 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carrelet,_Esnandes,_Charente-Maritime,_august_2015.jpg",
-  "src": "/photos/43441305.jpg"
+  "src": "/photos/43441305.jpg",
+  "exif": {
+   "camera": "Sony DSLR-A550",
+   "lens": "18-250mm F3.5-6.3",
+   "focal": "50mm",
+   "aperture": "f/10",
+   "shutter": "1/400s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "40090120",
@@ -483,7 +868,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aguarales_de_Valpalmas,_Zaragoza,_Espa%C3%B1a,_2015-01-06,_DD_26.JPG",
-  "src": "/photos/40090120.jpg"
+  "src": "/photos/40090120.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark III",
+   "lens": "EF24-70mm f/2.8L II USM",
+   "focal": "65mm",
+   "aperture": "f/11",
+   "shutter": "1/80s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "44218653",
@@ -492,7 +885,14 @@
   "license": "CC BY-SA 3.0 at",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Spullersee_im_Lechquellengebirge.jpg",
-  "src": "/photos/44218653.jpg"
+  "src": "/photos/44218653.jpg",
+  "exif": {
+   "camera": "Nikon D800E",
+   "focal": "44mm",
+   "aperture": "f/13",
+   "shutter": "1/640s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "65175343",
@@ -501,7 +901,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mekong_beach_in_Si_Phan_Don.jpg",
-  "src": "/photos/65175343.jpg"
+  "src": "/photos/65175343.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-70mm f/2.8L II USM",
+   "focal": "24mm",
+   "aperture": "f/6.3",
+   "shutter": "1/320s",
+   "iso": "ISO 640"
+  }
  },
  {
   "id": "42151596",
@@ -510,7 +918,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dune_de_sable_au_parc_Culturel_De_l%27Ahaggar_crop.jpg",
-  "src": "/photos/42151596.jpg"
+  "src": "/photos/42151596.jpg",
+  "exif": {
+   "camera": "Nikon D5000",
+   "lens": "18-55mm f/3.5-5.6",
+   "focal": "18mm",
+   "aperture": "f/9",
+   "shutter": "1/400s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "49225310",
@@ -519,7 +935,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Stausee,_Anleger_--_2016_--_2859.jpg",
-  "src": "/photos/49225310.jpg"
+  "src": "/photos/49225310.jpg",
+  "exif": {
+   "camera": "Canon EOS 70D",
+   "lens": "EF-S55-250mm f/4-5.6 IS STM",
+   "focal": "100mm",
+   "aperture": "f/5",
+   "shutter": "1/2500s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "36970215",
@@ -528,7 +952,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg",
-  "src": "/photos/36970215.jpg"
+  "src": "/photos/36970215.jpg",
+  "exif": {
+   "camera": "Nikon D7000",
+   "lens": "18-55mm f/3.5-5.6",
+   "focal": "18mm",
+   "aperture": "f/10",
+   "shutter": "1/6s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "41239067",
@@ -537,7 +969,15 @@
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arabs_Baths_of_Alhama_de_Granada_in_Andalusia,_Spain.jpg",
-  "src": "/photos/41239067.jpg"
+  "src": "/photos/41239067.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark II",
+   "lens": "EF24-105mm f/4L IS USM",
+   "focal": "24mm",
+   "aperture": "f/9",
+   "shutter": "20s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "42693542",
@@ -546,7 +986,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hrad_Pern%C5%A1tejn_(Pernstein)_-_br%C3%A1na_(5._n%C3%A1dvo%C5%99%C3%AD).JPG",
-  "src": "/photos/42693542.jpg"
+  "src": "/photos/42693542.jpg",
+  "exif": {
+   "camera": "Nikon D3100",
+   "focal": "38mm",
+   "aperture": "f/4.5",
+   "shutter": "1/13s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "36099454",
@@ -555,7 +1002,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Track_on_Fremington_Edge.jpg",
-  "src": "/photos/36099454.jpg"
+  "src": "/photos/36099454.jpg",
+  "exif": {
+   "camera": "Olympus E-M1",
+   "focal": "18mm",
+   "aperture": "f/5.6",
+   "shutter": "1/1000s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "40309075",
@@ -564,7 +1018,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Kotajk,_Stragany_z_jedzeniem_przed_klasztorem_Geghard_(04).jpg",
-  "src": "/photos/40309075.jpg"
+  "src": "/photos/40309075.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "38mm",
+   "aperture": "f/8",
+   "shutter": "1/100s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "61361338",
@@ -573,7 +1034,15 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alone_in_the_unspoilt_wilderness_(Unsplash).jpg",
-  "src": "/photos/61361338.jpg"
+  "src": "/photos/61361338.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "lens": "35mm f/1.8",
+   "focal": "35mm",
+   "aperture": "f/8",
+   "shutter": "1/200s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "21962258",
@@ -582,7 +1051,14 @@
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Egg_without_Eggshell_5859.jpg",
-  "src": "/photos/21962258.jpg"
+  "src": "/photos/21962258.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "focal": "85mm",
+   "aperture": "f/8",
+   "shutter": "1/125s",
+   "iso": "ISO 250"
+  }
  },
  {
   "id": "37455314",
@@ -591,7 +1067,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Gagra,_Pla%C5%BCa_(09).jpg",
-  "src": "/photos/37455314.jpg"
+  "src": "/photos/37455314.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "63mm",
+   "aperture": "f/8",
+   "shutter": "1/125s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "36921542",
@@ -600,7 +1083,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gobi,_Klasztor_Chamaryn_(07).jpg",
-  "src": "/photos/36921542.jpg"
+  "src": "/photos/36921542.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "34mm",
+   "aperture": "f/11",
+   "shutter": "1/320s",
+   "iso": "ISO 400"
+  }
  },
  {
   "id": "36304960",
@@ -609,7 +1099,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Scar_House_Reservoir_Dam.jpg",
-  "src": "/photos/36304960.jpg"
+  "src": "/photos/36304960.jpg",
+  "exif": {
+   "camera": "Olympus E-M5",
+   "focal": "25mm",
+   "aperture": "f/4",
+   "shutter": "1/1000s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "28608413",
@@ -618,7 +1115,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Czech-2013-Prague-Astronomical_clock_face.jpg",
-  "src": "/photos/28608413.jpg"
+  "src": "/photos/28608413.jpg",
+  "exif": {
+   "camera": "Leaf Aptus-II 12/Mamiya 645DF/645AFD",
+   "focal": "150mm",
+   "aperture": "f/13",
+   "shutter": "1/140s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "43440391",
@@ -627,7 +1131,15 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acc%C3%A8s_plage,_Sainte-Marie,_R%C3%A9_island,_august_2015.jpg",
-  "src": "/photos/43440391.jpg"
+  "src": "/photos/43440391.jpg",
+  "exif": {
+   "camera": "Sony DSLR-A550",
+   "lens": "18-250mm F3.5-6.3",
+   "focal": "18mm",
+   "aperture": "f/10",
+   "shutter": "1/400s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "79983275",
@@ -636,7 +1148,14 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Early_dawn_on_Cheow_Lan_Lake,_Thailand.jpg",
-  "src": "/photos/79983275.jpg"
+  "src": "/photos/79983275.jpg",
+  "exif": {
+   "camera": "Olympus E-P1",
+   "focal": "24mm",
+   "aperture": "f/7.1",
+   "shutter": "1/200s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "51854260",
@@ -645,7 +1164,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centro_hist%C3%B3rico,_Baku,_Azerbaiy%C3%A1n,_2016-09-26,_DD_221-223_HDR.jpg",
-  "src": "/photos/51854260.jpg"
+  "src": "/photos/51854260.jpg",
+  "exif": {
+   "camera": "Canon EOS 5DS R",
+   "lens": "EF16-35mm f/4L IS USM",
+   "focal": "16mm",
+   "aperture": "f/11",
+   "shutter": "1/2s",
+   "iso": "ISO 160"
+  }
  },
  {
   "id": "93980059",
@@ -654,7 +1181,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ajiaco_in_Bogot%C3%A1.jpg",
-  "src": "/photos/93980059.jpg"
+  "src": "/photos/93980059.jpg",
+  "exif": {
+   "camera": "Sony ILCE-5000",
+   "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+   "focal": "16mm",
+   "aperture": "f/10",
+   "shutter": "1/60s",
+   "iso": "ISO 320"
+  }
  },
  {
   "id": "73630548",
@@ -663,7 +1198,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_beetles.jpg",
-  "src": "/photos/73630548.jpg"
+  "src": "/photos/73630548.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF100mm f/2.8L Macro IS USM",
+   "focal": "100mm",
+   "aperture": "f/9",
+   "shutter": "1.6s",
+   "iso": "ISO 160"
+  }
  },
  {
   "id": "46409129",
@@ -672,7 +1215,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Sjunik,_Krajobraz_widziany_z_drogi_pomi%C4%99dzy_Zorac_Karer_a_Szaki_(02).jpg",
-  "src": "/photos/46409129.jpg"
+  "src": "/photos/46409129.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "lens": "EF-S15-85mm f/3.5-5.6 IS USM",
+   "focal": "24mm",
+   "aperture": "f/5.6",
+   "shutter": "1/400s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "22204352",
@@ -681,7 +1232,14 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patio_de_los_Arrayanes_detail_Alhambra_Granada_Spain.jpg",
-  "src": "/photos/22204352.jpg"
+  "src": "/photos/22204352.jpg",
+  "exif": {
+   "camera": "Sony DSLR-A550",
+   "focal": "35mm",
+   "aperture": "f/10",
+   "shutter": "1/50s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "37290290",
@@ -690,7 +1248,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1%C3%B3n_Silfra,_Parque_Nacional_de_%C3%9Eingvellir,_Su%C3%B0urland,_Islandia,_2014-08-16,_DD_055.JPG",
-  "src": "/photos/37290290.jpg"
+  "src": "/photos/37290290.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark II",
+   "lens": "EF24-105mm f/4L IS USM",
+   "focal": "32mm",
+   "aperture": "f/11",
+   "shutter": "1/80s",
+   "iso": "ISO 160"
+  }
  },
  {
   "id": "66966035",
@@ -699,7 +1265,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norderney,_Weststrand,_Hotel_--_2018_--_1050.jpg",
-  "src": "/photos/66966035.jpg"
+  "src": "/photos/66966035.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-105mm f/4L IS II USM",
+   "focal": "50mm",
+   "aperture": "f/14",
+   "shutter": "1/320s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "46048805",
@@ -708,7 +1282,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-  "src": "/photos/46048805.jpg"
+  "src": "/photos/46048805.jpg",
+  "exif": {
+   "camera": "Olympus E-M1",
+   "focal": "31mm",
+   "aperture": "f/4",
+   "shutter": "1/2000s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "46139106",
@@ -717,7 +1298,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Sjunik,_Krajobraz_widziany_z_drogi_M2_pomi%C4%99dzy_Goris_a_Szaki_(08).jpg",
-  "src": "/photos/46139106.jpg"
+  "src": "/photos/46139106.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "lens": "EF-S15-85mm f/3.5-5.6 IS USM",
+   "focal": "35mm",
+   "aperture": "f/4.5",
+   "shutter": "1/400s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "18287999",
@@ -726,7 +1315,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:AB_BDe_4-4_Jakobsbad_-_Urn%C3%A4sch.jpg",
-  "src": "/photos/18287999.jpg"
+  "src": "/photos/18287999.jpg",
+  "exif": {
+   "camera": "Canon EOS 50D",
+   "lens": "EF-S17-55mm f/2.8 IS USM",
+   "focal": "28mm",
+   "aperture": "f/8",
+   "shutter": "1/640s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "40489839",
@@ -735,7 +1332,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albeck_Benesirnitz_Leonhard-Kapelle_06052015_3266.jpg",
-  "src": "/photos/40489839.jpg"
+  "src": "/photos/40489839.jpg",
+  "exif": {
+   "camera": "Nikon D810",
+   "lens": "24-70mm f/2.8",
+   "focal": "24mm",
+   "aperture": "f/11",
+   "shutter": "1/100s",
+   "iso": "ISO 80"
+  }
  },
  {
   "id": "158157654",
@@ -744,7 +1349,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiking_trail_at_N%C3%A1mafjall_Mountain,_Iceland,_20240716_1124_1329.jpg",
-  "src": "/photos/158157654.jpg"
+  "src": "/photos/158157654.jpg",
+  "exif": {
+   "camera": "Nikon D750",
+   "lens": "24-85mm f/2.8-4",
+   "focal": "24mm",
+   "aperture": "f/9",
+   "shutter": "1/400s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "43951353",
@@ -753,7 +1366,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergtocht_van_Gimillan_(1805m.)_naar_Colle_Tsa_S%C3%A8tse_in_Cogne_Valley_(Itali%C3%AB)._Waterval_boven_Gimillan_gedeeltelijk_in_de_mist_03.jpg",
-  "src": "/photos/43951353.jpg"
+  "src": "/photos/43951353.jpg",
+  "exif": {
+   "camera": "Canon EOS M",
+   "lens": "EF-M18-55mm f/3.5-5.6 IS STM",
+   "focal": "55mm",
+   "aperture": "f/11",
+   "shutter": "1/40s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "79529895",
@@ -762,7 +1383,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evening_on_Kathleen_Lake.jpg",
-  "src": "/photos/79529895.jpg"
+  "src": "/photos/79529895.jpg",
+  "exif": {
+   "camera": "Nikon D7000",
+   "lens": "Tokina AT-X 116 PRO DX 11-16mm F2.8",
+   "focal": "14mm",
+   "aperture": "f/11",
+   "shutter": "1/6s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "104101424",
@@ -780,7 +1409,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albeck_Seebachern_Fahrweg_zum_Weissen_Kreuz_22112017_2052.jpg",
-  "src": "/photos/64495701.jpg"
+  "src": "/photos/64495701.jpg",
+  "exif": {
+   "camera": "Nikon D810",
+   "lens": "24-70mm f/2.8",
+   "focal": "50mm",
+   "aperture": "f/11",
+   "shutter": "1/200s",
+   "iso": "ISO 64"
+  }
  },
  {
   "id": "46846132",
@@ -798,7 +1435,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawn_on_S%C3%A8te_and_the_%C3%89tang_de_Thau.jpg",
-  "src": "/photos/33057495.jpg"
+  "src": "/photos/33057495.jpg",
+  "exif": {
+   "camera": "Nikon D600",
+   "lens": "35mm f/1.4",
+   "focal": "35mm",
+   "aperture": "f/10",
+   "shutter": "1/30s",
+   "iso": "ISO 160"
+  }
  },
  {
   "id": "32070863",
@@ -807,7 +1452,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avocado_red_peppers.jpg",
-  "src": "/photos/32070863.jpg"
+  "src": "/photos/32070863.jpg",
+  "exif": {
+   "camera": "Pentax K20D",
+   "focal": "70mm",
+   "aperture": "f/16",
+   "shutter": "1.5s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "80084016",
@@ -816,7 +1468,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meybille_Bay_07.jpg",
-  "src": "/photos/80084016.jpg"
+  "src": "/photos/80084016.jpg",
+  "exif": {
+   "camera": "Nikon D3300",
+   "lens": "TAMRON AF 18-270mm F3.5-6.3 Di II VC PZD B008N",
+   "focal": "18mm",
+   "aperture": "f/10",
+   "shutter": "1/320s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "38618139",
@@ -825,7 +1485,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg",
-  "src": "/photos/38618139.jpg"
+  "src": "/photos/38618139.jpg",
+  "exif": {
+   "camera": "Canon EOS 6D",
+   "lens": "EF100mm f/2.8L Macro IS USM",
+   "focal": "100mm",
+   "aperture": "f/8",
+   "shutter": "1/20s",
+   "iso": "ISO 160"
+  }
  },
  {
   "id": "128137973",
@@ -834,7 +1502,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catoctin_Mountain_and_farm_MD1.jpg",
-  "src": "/photos/128137973.jpg"
+  "src": "/photos/128137973.jpg",
+  "exif": {
+   "camera": "Canon EOS 5DS",
+   "lens": "EF100-400mm f/4.5-5.6L IS USM",
+   "focal": "135mm",
+   "aperture": "f/9",
+   "shutter": "1/125s",
+   "iso": "ISO 160"
+  }
  },
  {
   "id": "18839652",
@@ -843,7 +1519,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20090726_Birds_on_stick_Shanghai_Qibao_Imgp1996.jpg",
-  "src": "/photos/18839652.jpg"
+  "src": "/photos/18839652.jpg",
+  "exif": {
+   "camera": "Pentax K100D Super",
+   "focal": "55mm",
+   "aperture": "f/9.5",
+   "shutter": "1/125s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "38285282",
@@ -852,7 +1535,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Reliktowy_Park_Narodowy_Rica,_Widok_na_jezioro_Rica_od_strony_po%C5%82udniowo-zachodniej_(10).jpg",
-  "src": "/photos/38285282.jpg"
+  "src": "/photos/38285282.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "32mm",
+   "aperture": "f/9",
+   "shutter": "1/125s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "88494704",
@@ -861,7 +1551,14 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg",
-  "src": "/photos/88494704.jpg"
+  "src": "/photos/88494704.jpg",
+  "exif": {
+   "camera": "Panasonic DMC-FZ1000",
+   "focal": "20mm",
+   "aperture": "f/6.3",
+   "shutter": "1/2s",
+   "iso": "ISO 125"
+  }
  },
  {
   "id": "65396741",
@@ -870,7 +1567,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kifli_made_with_spelt_flour_(Serbian_cuisine).jpg",
-  "src": "/photos/65396741.jpg"
+  "src": "/photos/65396741.jpg",
+  "exif": {
+   "camera": "Olympus E-M1",
+   "focal": "45mm",
+   "aperture": "f/4.5",
+   "shutter": "1/40s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "85063310",
@@ -879,7 +1583,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Mountains_National_Park_(AU),_Three_Sisters_--_2019_--_1983.jpg",
-  "src": "/photos/85063310.jpg"
+  "src": "/photos/85063310.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-105mm f/4L IS II USM",
+   "focal": "50mm",
+   "aperture": "f/8",
+   "shutter": "1/200s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "57286922",
@@ -897,7 +1609,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Nowy_Aton,_Widok_z_Twierdzy_Anakopia_(07).jpg",
-  "src": "/photos/37204593.jpg"
+  "src": "/photos/37204593.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "15mm",
+   "aperture": "f/8",
+   "shutter": "1/160s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "94944997",
@@ -906,7 +1625,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borkum,_Hauptstrand_--_2020_--_2691_(bw).jpg",
-  "src": "/photos/94944997.jpg"
+  "src": "/photos/94944997.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-105mm f/4L IS II USM",
+   "focal": "85mm",
+   "aperture": "f/8",
+   "shutter": "1/160s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "106159971",
@@ -915,7 +1642,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20210313_Views_from_Rechelkopf_03.jpg",
-  "src": "/photos/106159971.jpg"
+  "src": "/photos/106159971.jpg",
+  "exif": {
+   "camera": "Nikon D750",
+   "lens": "50mm f/1.8",
+   "focal": "50mm",
+   "aperture": "f/5.6",
+   "shutter": "1/640s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "75040711",
@@ -924,7 +1659,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almsee_Nordbucht-4224.jpg",
-  "src": "/photos/75040711.jpg"
+  "src": "/photos/75040711.jpg",
+  "exif": {
+   "camera": "Nikon D500",
+   "lens": "TAMRON SP 24-70mm F/2.8 Di VC USD G2 A032N",
+   "focal": "58mm",
+   "aperture": "f/8",
+   "shutter": "1/80s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "117628069",
@@ -933,7 +1676,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20210619_Sylvensteinspeicher_02.jpg",
-  "src": "/photos/117628069.jpg"
+  "src": "/photos/117628069.jpg",
+  "exif": {
+   "camera": "Nikon D750",
+   "lens": "50mm f/1.8",
+   "focal": "50mm",
+   "aperture": "f/5.6",
+   "shutter": "1/1000s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "79966836",
@@ -942,7 +1693,14 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_road_in_southern_Thailand_wilderness,_Surat_Thani.jpg",
-  "src": "/photos/79966836.jpg"
+  "src": "/photos/79966836.jpg",
+  "exif": {
+   "camera": "Olympus E-P1",
+   "focal": "14mm",
+   "aperture": "f/8",
+   "shutter": "1/400s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "32123985",
@@ -951,7 +1709,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Paczk%C3%B3w,_staw.jpg",
-  "src": "/photos/32123985.jpg"
+  "src": "/photos/32123985.jpg",
+  "exif": {
+   "camera": "Nikon D80",
+   "focal": "10mm",
+   "aperture": "f/4",
+   "shutter": "1/15s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "91973269",
@@ -960,7 +1725,14 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capileira_seen_from_the_Sulayr_Trail_(DSCF5861).jpg",
-  "src": "/photos/91973269.jpg"
+  "src": "/photos/91973269.jpg",
+  "exif": {
+   "camera": "Fujifilm X-T1",
+   "focal": "39mm",
+   "aperture": "f/11",
+   "shutter": "1/340s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "112278099",
@@ -969,7 +1741,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doi_Pui_mountains,_Chiang_Mai,_Thailand.jpg",
-  "src": "/photos/112278099.jpg"
+  "src": "/photos/112278099.jpg",
+  "exif": {
+   "camera": "Olympus E-P1",
+   "lens": "OLYMPUS M.14-42mm F3.5-5.6",
+   "focal": "30mm",
+   "aperture": "f/9",
+   "shutter": "1/250s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "79388950",
@@ -978,7 +1758,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_sand_beach_north_of_Kaikoura,_Canterbury,_New_Zealand.jpg",
-  "src": "/photos/79388950.jpg"
+  "src": "/photos/79388950.jpg",
+  "exif": {
+   "camera": "Canon EOS 6D",
+   "lens": "EF24-70mm f/4L IS USM",
+   "focal": "57mm",
+   "aperture": "f/11",
+   "shutter": "1/10s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "9094513",
@@ -987,7 +1775,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bleu_de_Gex.jpg",
-  "src": "/photos/9094513.jpg"
+  "src": "/photos/9094513.jpg",
+  "exif": {
+   "camera": "Olympus E-400",
+   "focal": "79mm",
+   "aperture": "f/8",
+   "shutter": "1/20s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "40765770",
@@ -996,7 +1791,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Roka%22_brand_chocolate_wafer_balls,_2015-06-06.jpg",
-  "src": "/photos/40765770.jpg"
+  "src": "/photos/40765770.jpg",
+  "exif": {
+   "camera": "Canon EOS 60D",
+   "lens": "EF100mm f/2.8L Macro IS USM",
+   "focal": "100mm",
+   "aperture": "f/9",
+   "shutter": "1/4s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "75638437",
@@ -1005,7 +1808,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_small_loch_in_the_saddle_between_Beinn_an_Dothaidh_and_Beinn_Dorain,_Scotland_01.jpg",
-  "src": "/photos/75638437.jpg"
+  "src": "/photos/75638437.jpg",
+  "exif": {
+   "camera": "Canon EOS 6D",
+   "lens": "EF16-35mm f/4L IS USM",
+   "focal": "33mm",
+   "aperture": "f/11",
+   "shutter": "1/15s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "85063292",
@@ -1014,7 +1825,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Mountains_National_Park_(AU),_Three_Sisters_--_2019_--_1946.jpg",
-  "src": "/photos/85063292.jpg"
+  "src": "/photos/85063292.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-105mm f/4L IS II USM",
+   "focal": "24mm",
+   "aperture": "f/8",
+   "shutter": "1/160s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "10326750",
@@ -1023,7 +1842,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coulommiers_lait_cru.jpg",
-  "src": "/photos/10326750.jpg"
+  "src": "/photos/10326750.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "lens": "18-105mm f/3.5-5.6",
+   "focal": "66mm",
+   "aperture": "f/16",
+   "shutter": "1/25s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "80438340",
@@ -1032,7 +1859,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_lake_louise_pano_2019.jpg",
-  "src": "/photos/80438340.jpg"
+  "src": "/photos/80438340.jpg",
+  "exif": {
+   "camera": "Sony ILCE-7RM3",
+   "lens": "FE 24-105mm F4 G OSS",
+   "focal": "29mm",
+   "aperture": "f/8",
+   "shutter": "1/125s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "88426243",
@@ -1041,7 +1876,14 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Preparing_and_slicing_carrots.jpg",
-  "src": "/photos/88426243.jpg"
+  "src": "/photos/88426243.jpg",
+  "exif": {
+   "camera": "Panasonic DMC-FZ1000",
+   "focal": "12mm",
+   "aperture": "f/5.6",
+   "shutter": "1/4s",
+   "iso": "ISO 125"
+  }
  },
  {
   "id": "117628089",
@@ -1050,7 +1892,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20210619_Sylvensteinspeicher_09.jpg",
-  "src": "/photos/117628089.jpg"
+  "src": "/photos/117628089.jpg",
+  "exif": {
+   "camera": "Nikon D750",
+   "lens": "50mm f/1.8",
+   "focal": "50mm",
+   "aperture": "f/5.6",
+   "shutter": "1/1000s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "91154635",
@@ -1059,7 +1909,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grano_de_trigo_espelta,_2020-06-12,_DD_01-17_FS.jpg",
-  "src": "/photos/91154635.jpg"
+  "src": "/photos/91154635.jpg",
+  "exif": {
+   "camera": "Canon EOS 5DS R",
+   "lens": "MP-E65mm f/2.8 1-5x Macro Photo",
+   "focal": "65mm",
+   "aperture": "f/5.6",
+   "shutter": "1s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "75252924",
@@ -1068,7 +1926,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-12-20-Turkish_pastry_with_cream_filling-1253.jpg",
-  "src": "/photos/75252924.jpg"
+  "src": "/photos/75252924.jpg",
+  "exif": {
+   "camera": "Canon EOS 80D",
+   "lens": "EF24-105mm f/4L IS USM",
+   "focal": "73mm",
+   "aperture": "f/16",
+   "shutter": "1/1s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "64020989",
@@ -1077,7 +1943,12 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dried_Star_Anise_Fruit_Seeds.jpg",
-  "src": "/photos/64020989.jpg"
+  "src": "/photos/64020989.jpg",
+  "exif": {
+   "camera": "Canon EOS 77D",
+   "lens": "100mm",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "84954222",
@@ -1086,7 +1957,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canberra_(AU),_Commonwealth_Avenue_Bridge_--_2019_--_1811.jpg",
-  "src": "/photos/84954222.jpg"
+  "src": "/photos/84954222.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-105mm f/4L IS II USM",
+   "focal": "35mm",
+   "aperture": "f/14",
+   "shutter": "1/80s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "19777170",
@@ -1095,7 +1974,10 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%27Umbracle,_Valencia,_Spain_-_Jan_2007.jpg",
-  "src": "/photos/19777170.jpg"
+  "src": "/photos/19777170.jpg",
+  "exif": {
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "36289052",
@@ -1104,7 +1986,15 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parasols,_Evening,_Beach,_Rincon_de_la_Victoria,_Andalusia,_Spain.jpg",
-  "src": "/photos/36289052.jpg"
+  "src": "/photos/36289052.jpg",
+  "exif": {
+   "camera": "Sony DSLR-A550",
+   "lens": "18-250mm F3.5-6.3",
+   "focal": "50mm",
+   "aperture": "f/10",
+   "shutter": "1/30s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "60008323",
@@ -1113,7 +2003,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parboiled_rice_with_chicken,_peppers,_cucurbita,_peas_and_tomato.jpg",
-  "src": "/photos/60008323.jpg"
+  "src": "/photos/60008323.jpg",
+  "exif": {
+   "camera": "Panasonic DMC-G80",
+   "lens": "LUMIX G 25/F1.7",
+   "focal": "25mm",
+   "aperture": "f/4.5",
+   "shutter": "1/50s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "27597836",
@@ -1122,7 +2020,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:01_Gorges_du_Tarn_Roc_des_Hourtous.jpg",
-  "src": "/photos/27597836.jpg"
+  "src": "/photos/27597836.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "lens": "11-16mm f/2.8",
+   "focal": "11mm",
+   "aperture": "f/9",
+   "shutter": "1/200s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "46033536",
@@ -1131,7 +2037,15 @@
   "license": "CC BY-SA 3.0 at",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poertschach_Johannes-Brahms-Promenade_Promenadenbad_Rutschenturm_25122015_9840_169crop.jpg",
-  "src": "/photos/46033536.jpg"
+  "src": "/photos/46033536.jpg",
+  "exif": {
+   "camera": "Nikon D810",
+   "lens": "24-70mm f/2.8",
+   "focal": "70mm",
+   "aperture": "f/10",
+   "shutter": "1/200s",
+   "iso": "ISO 72"
+  }
  },
  {
   "id": "16077570",
@@ -1140,7 +2054,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011-08-01_10-31-42_Switzerland_Segl-Maria.jpg",
-  "src": "/photos/16077570.jpg"
+  "src": "/photos/16077570.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "focal": "18mm",
+   "aperture": "f/10",
+   "shutter": "1/250s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "28889862",
@@ -1149,7 +2070,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:205kei_train_in_JR_Nikko_line_02.JPG",
-  "src": "/photos/28889862.jpg"
+  "src": "/photos/28889862.jpg",
+  "exif": {
+   "camera": "Nikon D200",
+   "focal": "29mm",
+   "aperture": "f/10",
+   "shutter": "1/400s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "122143983",
@@ -1158,7 +2086,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cliff_Lake,_Lassen_Volcanic_National_Park-8179.jpg",
-  "src": "/photos/122143983.jpg"
+  "src": "/photos/122143983.jpg",
+  "exif": {
+   "camera": "Canon EOS R3",
+   "lens": "RF24-70mm F2.8 L IS USM",
+   "focal": "28mm",
+   "aperture": "f/13",
+   "shutter": "1/60s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "40172264",
@@ -1167,7 +2103,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Botanic_Garden_New_York_May_2015_003.jpg",
-  "src": "/photos/40172264.jpg"
+  "src": "/photos/40172264.jpg",
+  "exif": {
+   "camera": "Nikon D7000",
+   "lens": "11-16mm f/2.8",
+   "focal": "11mm",
+   "aperture": "f/8",
+   "shutter": "1/160s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "79938125",
@@ -1176,7 +2120,14 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abudelauri_valley_under_clouds,_early_summer,_Georgia.jpg",
-  "src": "/photos/79938125.jpg"
+  "src": "/photos/79938125.jpg",
+  "exif": {
+   "camera": "Sony SLT-A55V",
+   "focal": "17mm",
+   "aperture": "f/5.6",
+   "shutter": "1/250s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "37204631",
@@ -1185,7 +2136,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Nowy_Aton,_Widok_ze_szczytu_G%C3%B3ry_Iwerskiej_(10).jpg",
-  "src": "/photos/37204631.jpg"
+  "src": "/photos/37204631.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "20mm",
+   "aperture": "f/9",
+   "shutter": "1/200s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "117408216",
@@ -1194,7 +2152,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dagestan-015.jpg",
-  "src": "/photos/117408216.jpg"
+  "src": "/photos/117408216.jpg",
+  "exif": {
+   "camera": "Canon EOS M",
+   "lens": "EF-M18-55mm f/3.5-5.6 IS STM",
+   "focal": "44mm",
+   "aperture": "f/8",
+   "shutter": "1/400s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "58558810",
@@ -1203,7 +2169,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurora_amaz%C3%B4nica_no_Lago_do_Cuni%C3%A3.jpg",
-  "src": "/photos/58558810.jpg"
+  "src": "/photos/58558810.jpg",
+  "exif": {
+   "camera": "Canon EOS 6D",
+   "lens": "EF24-105mm f/4L IS USM",
+   "focal": "105mm",
+   "aperture": "f/14",
+   "shutter": "1/1600s",
+   "iso": "ISO 500"
+  }
  },
  {
   "id": "27450733",
@@ -1212,7 +2186,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dorayaki_001_(2).jpg",
-  "src": "/photos/27450733.jpg"
+  "src": "/photos/27450733.jpg",
+  "exif": {
+   "camera": "Nikon D5000",
+   "focal": "28mm",
+   "aperture": "f/16",
+   "shutter": "1/1s",
+   "iso": "ISO 320"
+  }
  },
  {
   "id": "28822769",
@@ -1221,7 +2202,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:01_Calanche_Piana.jpg",
-  "src": "/photos/28822769.jpg"
+  "src": "/photos/28822769.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "lens": "11-16mm f/2.8",
+   "focal": "16mm",
+   "aperture": "f/10",
+   "shutter": "1/250s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "66475518",
@@ -1230,7 +2219,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Don_Puay_river_bank_landscape_at_sunset.jpg",
-  "src": "/photos/66475518.jpg"
+  "src": "/photos/66475518.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-70mm f/2.8L II USM",
+   "focal": "24mm",
+   "aperture": "f/10",
+   "shutter": "1/250s",
+   "iso": "ISO 800"
+  }
  },
  {
   "id": "29515451",
@@ -1239,7 +2236,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bussaglia_plage_Serriera.jpg",
-  "src": "/photos/29515451.jpg"
+  "src": "/photos/29515451.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "lens": "18-105mm f/3.5-5.6",
+   "focal": "18mm",
+   "aperture": "f/8",
+   "shutter": "1/400s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "124260593",
@@ -1248,7 +2253,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breil-Brigels,_Lag_da_Breil-_Flem._23-09-2022._(d.j.b)_04.jpg",
-  "src": "/photos/124260593.jpg"
+  "src": "/photos/124260593.jpg",
+  "exif": {
+   "camera": "Canon EOS M",
+   "lens": "EF-M18-55mm f/3.5-5.6 IS STM",
+   "focal": "55mm",
+   "aperture": "f/11",
+   "shutter": "4s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "46577822",
@@ -1257,7 +2270,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeropuerto,_Gibraltar,_2015-12-09,_DD_01.JPG",
-  "src": "/photos/46577822.jpg"
+  "src": "/photos/46577822.jpg",
+  "exif": {
+   "camera": "Canon EOS 5DS R",
+   "lens": "EF24-105mm f/4L IS USM",
+   "focal": "32mm",
+   "aperture": "f/11",
+   "shutter": "1/40s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "50693422",
@@ -1266,7 +2287,14 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Courtyard_Zappeion_Athens,_Greece.jpg",
-  "src": "/photos/50693422.jpg"
+  "src": "/photos/50693422.jpg",
+  "exif": {
+   "lens": "FE 24-240mm F3.5-6.3 OSS",
+   "focal": "27mm",
+   "aperture": "f/9",
+   "shutter": "1/80s",
+   "iso": "ISO 50"
+  }
  },
  {
   "id": "74931779",
@@ -1275,7 +2303,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breil-Brigels._(actm)_02.jpg",
-  "src": "/photos/74931779.jpg"
+  "src": "/photos/74931779.jpg",
+  "exif": {
+   "camera": "Canon EOS M",
+   "lens": "EF-M18-55mm f/3.5-5.6 IS STM",
+   "focal": "23mm",
+   "aperture": "f/11",
+   "shutter": "1/250s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "58958923",
@@ -1284,7 +2320,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beskid_S%C4%85decki_in_winter_2016_05.jpg",
-  "src": "/photos/58958923.jpg"
+  "src": "/photos/58958923.jpg",
+  "exif": {
+   "camera": "Nikon D3100",
+   "focal": "24mm",
+   "aperture": "f/8",
+   "shutter": "1/250s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "51051695",
@@ -1293,7 +2336,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Buldern,_Schloss_Buldern_--_2015_--_0040-4.jpg",
-  "src": "/photos/51051695.jpg"
+  "src": "/photos/51051695.jpg",
+  "exif": {
+   "camera": "Canon EOS 70D",
+   "lens": "EF-S15-85mm f/3.5-5.6 IS USM",
+   "focal": "28mm",
+   "aperture": "f/4.5",
+   "shutter": "8s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "78703757",
@@ -1302,7 +2353,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bennett_Lake.jpg",
-  "src": "/photos/78703757.jpg"
+  "src": "/photos/78703757.jpg",
+  "exif": {
+   "camera": "Nikon D7000",
+   "lens": "16-85mm f/3.5-5.6",
+   "focal": "30mm",
+   "aperture": "f/8",
+   "shutter": "1/200s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "74985120",
@@ -1311,7 +2370,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bulgarian_dish_02.jpg",
-  "src": "/photos/74985120.jpg"
+  "src": "/photos/74985120.jpg",
+  "exif": {
+   "camera": "Panasonic DMC-FZ1000",
+   "focal": "9.1mm",
+   "aperture": "f/2.8",
+   "shutter": "1/60s",
+   "iso": "ISO 125"
+  }
  },
  {
   "id": "33032133",
@@ -1320,7 +2386,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amanhecer_no_Hercules_--.jpg",
-  "src": "/photos/33032133.jpg"
+  "src": "/photos/33032133.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "lens": "17-50mm f/2.8",
+   "focal": "17mm",
+   "aperture": "f/13",
+   "shutter": "6s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "41936",
@@ -1338,7 +2412,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:01-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%99%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%84%E0%B8%B9%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A4%E0%B8%AB%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B9%8C.jpg",
-  "src": "/photos/62891762.jpg"
+  "src": "/photos/62891762.jpg",
+  "exif": {
+   "camera": "Nikon D810",
+   "lens": "16-35mm f/4",
+   "focal": "22mm",
+   "aperture": "f/8",
+   "shutter": "1/25s",
+   "iso": "ISO 31"
+  }
  },
  {
   "id": "36060513",
@@ -1347,7 +2429,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busskur_i_Riisskov_natfoto_version_2.jpg",
-  "src": "/photos/36060513.jpg"
+  "src": "/photos/36060513.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark III",
+   "focal": "70mm",
+   "aperture": "f/4",
+   "shutter": "1/5s",
+   "iso": "ISO 1600"
+  }
  },
  {
   "id": "108271315",
@@ -1356,7 +2445,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Algar_do_Carvao,_isla_de_Terceira,_Azores,_Portugal,_2020-07-25,_DD_68-70_HDR.jpg",
-  "src": "/photos/108271315.jpg"
+  "src": "/photos/108271315.jpg",
+  "exif": {
+   "camera": "Canon EOS 5DS R",
+   "lens": "EF16-35mm f/4L IS USM",
+   "focal": "16mm",
+   "aperture": "f/8",
+   "shutter": "1/2500s",
+   "iso": "ISO 320"
+  }
  },
  {
   "id": "40413405",
@@ -1365,7 +2462,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Choco-Banana_Flavor_Pocky_(Indonesia),_2015-05-24.jpg",
-  "src": "/photos/40413405.jpg"
+  "src": "/photos/40413405.jpg",
+  "exif": {
+   "camera": "Canon EOS 60D",
+   "lens": "EF100mm f/2.8L Macro IS USM",
+   "focal": "100mm",
+   "aperture": "f/11",
+   "shutter": "1/1s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "12245242",
@@ -1374,7 +2479,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20090719_Crkva_Gospa_od_Zdravlja_Kotor_Bay_Montenegro.jpg",
-  "src": "/photos/12245242.jpg"
+  "src": "/photos/12245242.jpg",
+  "exif": {
+   "camera": "Nikon D700",
+   "focal": "50mm",
+   "aperture": "f/11",
+   "shutter": "1/320s",
+   "iso": "ISO 400"
+  }
  },
  {
   "id": "11749440",
@@ -1383,7 +2495,14 @@
   "license": "Public domain",
   "licenseUrl": "",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brioche_aux_p%C3%A9pites_de_chocolat.jpg",
-  "src": "/photos/11749440.jpg"
+  "src": "/photos/11749440.jpg",
+  "exif": {
+   "camera": "Sony DSLR-A550",
+   "focal": "35mm",
+   "aperture": "f/5",
+   "shutter": "1/15s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "90554023",
@@ -1392,7 +2511,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Home_made_sour_dough_bread.jpg",
-  "src": "/photos/90554023.jpg"
+  "src": "/photos/90554023.jpg",
+  "exif": {
+   "camera": "Canon EOS 5DS R",
+   "lens": "TS-E24mm f/3.5L II",
+   "focal": "24mm",
+   "aperture": "f/16",
+   "shutter": "1/125s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "11263585",
@@ -1401,7 +2528,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gentau_Pic_du_Midi_Ossau.jpg",
-  "src": "/photos/11263585.jpg"
+  "src": "/photos/11263585.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "focal": "18mm",
+   "aperture": "f/16",
+   "shutter": "1/100s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "94226630",
@@ -1410,7 +2544,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Contre-jour_photograph_of_the_careening_of_a_pirogue_at_sunset_with_sunlight_through_a_hole_in_its_roof_Si_Phan_Don_Laos.jpg",
-  "src": "/photos/94226630.jpg"
+  "src": "/photos/94226630.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF11-24mm f/4L USM",
+   "focal": "11mm",
+   "aperture": "f/7.1",
+   "shutter": "1/200s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "124225214",
@@ -1419,7 +2561,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Stromboli_(view_from_the_northeast).jpg",
-  "src": "/photos/124225214.jpg"
+  "src": "/photos/124225214.jpg",
+  "exif": {
+   "camera": "Nikon D5",
+   "focal": "50mm",
+   "aperture": "f/8",
+   "shutter": "1/5000s",
+   "iso": "ISO 800"
+  }
  },
  {
   "id": "37447927",
@@ -1428,7 +2577,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Gagra,_Pla%C5%BCa_(01).jpg",
-  "src": "/photos/37447927.jpg"
+  "src": "/photos/37447927.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "15mm",
+   "aperture": "f/8",
+   "shutter": "1/160s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "123960504",
@@ -1437,7 +2593,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Alicudi_(view_from_the_south).jpg",
-  "src": "/photos/123960504.jpg"
+  "src": "/photos/123960504.jpg",
+  "exif": {
+   "camera": "Nikon D5",
+   "focal": "38mm",
+   "aperture": "f/8",
+   "shutter": "1/3200s",
+   "iso": "ISO 800"
+  }
  },
  {
   "id": "38416506",
@@ -1446,7 +2609,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Building_of_the_Salins_de_Frontignan_14.jpg",
-  "src": "/photos/38416506.jpg"
+  "src": "/photos/38416506.jpg",
+  "exif": {
+   "camera": "Nikon D810",
+   "lens": "14-24mm f/2.8",
+   "focal": "19mm",
+   "aperture": "f/10",
+   "shutter": "1/160s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "83143786",
@@ -1455,7 +2626,14 @@
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:01_Magura,_Romania_-_Piatra_Craiului_mountains.jpg",
-  "src": "/photos/83143786.jpg"
+  "src": "/photos/83143786.jpg",
+  "exif": {
+   "camera": "Canon EOS 600D",
+   "focal": "24mm",
+   "aperture": "f/8",
+   "shutter": "1/100s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "106155670",
@@ -1464,7 +2642,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boats_on_Lake_Oroville_during_the_2021_drought.jpg",
-  "src": "/photos/106155670.jpg"
+  "src": "/photos/106155670.jpg",
+  "exif": {
+   "camera": "Sony ILCE-7C",
+   "lens": "FE 35mm F1.4 GM",
+   "focal": "35mm",
+   "aperture": "f/10",
+   "shutter": "1/80s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "43533650",
@@ -1473,7 +2659,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banyuwangi_Indonesia_Onde-onde-01.jpg",
-  "src": "/photos/43533650.jpg"
+  "src": "/photos/43533650.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark III",
+   "lens": "EF24-105mm f/4L IS USM",
+   "focal": "84mm",
+   "aperture": "f/8",
+   "shutter": "1/400s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "87999069",
@@ -1482,7 +2676,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Careening_of_a_pirogue_on_a_sand_beach,_at_golden_hour,_in_Si_Phan_Don,_Laos.jpg",
-  "src": "/photos/87999069.jpg"
+  "src": "/photos/87999069.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-70mm f/2.8L II USM",
+   "focal": "24mm",
+   "aperture": "f/9",
+   "shutter": "1/200s",
+   "iso": "ISO 250"
+  }
  },
  {
   "id": "17172262",
@@ -1491,7 +2693,14 @@
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ensis_ensis_(Linnaeus_1758).jpg",
-  "src": "/photos/17172262.jpg"
+  "src": "/photos/17172262.jpg",
+  "exif": {
+   "camera": "Nikon D300",
+   "focal": "60mm",
+   "aperture": "f/11",
+   "shutter": "1/250s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "63354935",
@@ -1500,7 +2709,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Bangkok,_Dystrykt_Samphanthawong,_Ulica_Yaowarat,_Uliczne_jedzenie_(01).jpg",
-  "src": "/photos/63354935.jpg"
+  "src": "/photos/63354935.jpg",
+  "exif": {
+   "camera": "Canon EOS 6D",
+   "lens": "EF24-105mm f/4L IS USM",
+   "focal": "90mm",
+   "aperture": "f/5",
+   "shutter": "1/125s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "69470251",
@@ -1509,7 +2726,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:21-224-5054_NNP_Synevyr_RB_18.jpg",
-  "src": "/photos/69470251.jpg"
+  "src": "/photos/69470251.jpg",
+  "exif": {
+   "camera": "Nikon D7200",
+   "lens": "18-105mm f/3.5-5.6",
+   "focal": "50mm",
+   "aperture": "f/8",
+   "shutter": "1/125s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "36612474",
@@ -1518,7 +2743,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caba%C3%B1a_subterr%C3%A1nea_en_la_regi%C3%B3n_de_B%C3%BA%C3%B0ahraun,_Vesturland,_Islandia,_2014-08-14,_DD_046.JPG",
-  "src": "/photos/36612474.jpg"
+  "src": "/photos/36612474.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark II",
+   "lens": "EF24-105mm f/4L IS USM",
+   "focal": "47mm",
+   "aperture": "f/10",
+   "shutter": "1/50s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "37576892",
@@ -1527,7 +2760,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Picunda,_Wybrze%C5%BCe_Morza_Czarnego_(03).jpg",
-  "src": "/photos/37576892.jpg"
+  "src": "/photos/37576892.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "38mm",
+   "aperture": "f/9",
+   "shutter": "1/125s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "93003621",
@@ -1536,7 +2776,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pig_heads_in_a_market.jpg",
-  "src": "/photos/93003621.jpg"
+  "src": "/photos/93003621.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D",
+   "lens": "EF28-135mm f/3.5-5.6 IS USM",
+   "focal": "65mm",
+   "aperture": "f/6.3",
+   "shutter": "1/100s",
+   "iso": "ISO 800"
+  }
  },
  {
   "id": "44031669",
@@ -1545,7 +2793,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Ribblehead_Viaduct_1.jpg",
-  "src": "/photos/44031669.jpg"
+  "src": "/photos/44031669.jpg",
+  "exif": {
+   "camera": "Olympus E-M1",
+   "focal": "75mm",
+   "aperture": "f/2.8",
+   "shutter": "1/2000s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "37204408",
@@ -1554,7 +2809,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Nowy_Aton,_Widok_ze_szczytu_G%C3%B3ry_Iwerskiej_(05).jpg",
-  "src": "/photos/37204408.jpg"
+  "src": "/photos/37204408.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "27mm",
+   "aperture": "f/10",
+   "shutter": "1/160s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "158157664",
@@ -1563,7 +2825,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiking_trail_at_N%C3%A1mafjall_Mountain,_Iceland,_20240716_1126_1334.jpg",
-  "src": "/photos/158157664.jpg"
+  "src": "/photos/158157664.jpg",
+  "exif": {
+   "camera": "Nikon D750",
+   "lens": "24-85mm f/2.8-4",
+   "focal": "24mm",
+   "aperture": "f/9",
+   "shutter": "1/400s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "44208043",
@@ -1572,7 +2842,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wildpark_--_2015_--_8894-8.jpg",
-  "src": "/photos/44208043.jpg"
+  "src": "/photos/44208043.jpg",
+  "exif": {
+   "camera": "Canon EOS 70D",
+   "lens": "EF-S15-85mm f/3.5-5.6 IS USM",
+   "focal": "55mm",
+   "aperture": "f/9",
+   "shutter": "1/8s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "36787304",
@@ -1581,7 +2859,15 @@
   "license": "CC BY-SA 3.0 de",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:140531_Forellen_auf_dem_Grill.jpg",
-  "src": "/photos/36787304.jpg"
+  "src": "/photos/36787304.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "lens": "EF50mm f/1.8 II",
+   "focal": "50mm",
+   "aperture": "f/5.6",
+   "shutter": "1/250s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "64790035",
@@ -1590,7 +2876,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Lake_in_Mount_Cook_National_Park.jpg",
-  "src": "/photos/64790035.jpg"
+  "src": "/photos/64790035.jpg",
+  "exif": {
+   "camera": "Nikon D3300",
+   "lens": "TAMRON AF 18-270mm F3.5-6.3 Di II VC PZD B008N",
+   "focal": "18mm",
+   "aperture": "f/9",
+   "shutter": "1/1000s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "90833177",
@@ -1599,7 +2893,14 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_tree_and_a_mountain_along_the_Padjelantaleden_(DSCF1065).jpg",
-  "src": "/photos/90833177.jpg"
+  "src": "/photos/90833177.jpg",
+  "exif": {
+   "camera": "Fujifilm X-T1",
+   "focal": "39mm",
+   "aperture": "f/11",
+   "shutter": "1/20s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "40538870",
@@ -1608,7 +2909,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berdorf_(LU),_Hohllay_--_2015_--_6097-101.jpg",
-  "src": "/photos/40538870.jpg"
+  "src": "/photos/40538870.jpg",
+  "exif": {
+   "camera": "Canon EOS 70D",
+   "lens": "EF-S10-22mm f/3.5-4.5 USM",
+   "focal": "12mm",
+   "aperture": "f/9",
+   "shutter": "6s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "20032063",
@@ -1617,7 +2926,14 @@
   "license": "Public domain",
   "licenseUrl": "",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edible_fungi_in_basket_2012_G1.jpg",
-  "src": "/photos/20032063.jpg"
+  "src": "/photos/20032063.jpg",
+  "exif": {
+   "camera": "Canon EOS 550D",
+   "focal": "50mm",
+   "aperture": "f/8",
+   "shutter": "1/200s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "31283927",
@@ -1626,7 +2942,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fv55_road_at_Sognefjellet,_2013_June.jpg",
-  "src": "/photos/31283927.jpg"
+  "src": "/photos/31283927.jpg",
+  "exif": {
+   "camera": "Canon EOS 7D",
+   "lens": "EF-S15-85mm f/3.5-5.6 IS USM",
+   "focal": "50mm",
+   "aperture": "f/7.1",
+   "shutter": "1/1000s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "38220125",
@@ -1635,7 +2959,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agepsta.jpg",
-  "src": "/photos/38220125.jpg"
+  "src": "/photos/38220125.jpg",
+  "exif": {
+   "camera": "Canon EOS 1100D",
+   "focal": "35mm",
+   "aperture": "f/11",
+   "shutter": "1/320s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "39788217",
@@ -1644,7 +2975,14 @@
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barranco_Valle_de_la_Fuente_-_Fuerteventura.jpg",
-  "src": "/photos/39788217.jpg"
+  "src": "/photos/39788217.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "lens": "18-135mm",
+   "focal": "35mm",
+   "aperture": "f/5",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "19279002",
@@ -1662,7 +3000,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arromanches_plage.jpg",
-  "src": "/photos/25149660.jpg"
+  "src": "/photos/25149660.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "lens": "18-105mm f/3.5-5.6",
+   "focal": "22mm",
+   "aperture": "f/10",
+   "shutter": "1/500s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "37327805",
@@ -1671,7 +3017,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chimborazo_01.jpg",
-  "src": "/photos/37327805.jpg"
+  "src": "/photos/37327805.jpg",
+  "exif": {
+   "camera": "Canon EOS REBEL T4i",
+   "lens": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focal": "20mm",
+   "aperture": "f/11",
+   "shutter": "1/320s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "22022215",
@@ -1680,7 +3034,14 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Partal_pavilion_bassin_detail_1_edit.jpg",
-  "src": "/photos/22022215.jpg"
+  "src": "/photos/22022215.jpg",
+  "exif": {
+   "camera": "Sony DSLR-A550",
+   "focal": "28mm",
+   "aperture": "f/14",
+   "shutter": "1/13s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "44746342",
@@ -1689,7 +3050,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afternoon_at_Tennfjorden,_Raftsundet,_Hinn%C3%B8ya,_Norway,_2015_September_(02).jpg",
-  "src": "/photos/44746342.jpg"
+  "src": "/photos/44746342.jpg",
+  "exif": {
+   "camera": "Canon EOS 7D",
+   "lens": "EF-S15-85mm f/3.5-5.6 IS USM",
+   "focal": "21mm",
+   "aperture": "f/9",
+   "shutter": "1/800s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "47999944",
@@ -1698,7 +3067,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chimborazo_05.jpg",
-  "src": "/photos/47999944.jpg"
+  "src": "/photos/47999944.jpg",
+  "exif": {
+   "camera": "Canon EOS REBEL T4i",
+   "lens": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focal": "35mm",
+   "aperture": "f/10",
+   "shutter": "1/250s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "32684738",
@@ -1707,7 +3084,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presa_de_El_Atazar_-_01.jpg",
-  "src": "/photos/32684738.jpg"
+  "src": "/photos/32684738.jpg",
+  "exif": {
+   "camera": "Canon EOS 60D",
+   "lens": "11-16mm",
+   "focal": "11mm",
+   "aperture": "f/7.1",
+   "shutter": "1/250s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "30255126",
@@ -1716,7 +3101,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_South_Olive_Street_--_2012_--_4847.jpg",
-  "src": "/photos/30255126.jpg"
+  "src": "/photos/30255126.jpg",
+  "exif": {
+   "camera": "Canon EOS 600D",
+   "lens": "EF-S18-135mm f/3.5-5.6 IS",
+   "focal": "19mm",
+   "aperture": "f/10",
+   "shutter": "5s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "132865883",
@@ -1725,7 +3118,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Lagoon_with_%C3%9Eorbj%C3%B6rn,_Iceland,_20230430_1626_3692.jpg",
-  "src": "/photos/132865883.jpg"
+  "src": "/photos/132865883.jpg",
+  "exif": {
+   "camera": "Nikon D750",
+   "focal": "50mm",
+   "aperture": "f/10",
+   "shutter": "1/100s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "127814256",
@@ -1734,7 +3134,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breil-Brigels,_Lag_da_Breil-_Flem._23-09-2022._(actm.)_11.jpg",
-  "src": "/photos/127814256.jpg"
+  "src": "/photos/127814256.jpg",
+  "exif": {
+   "camera": "Canon EOS M",
+   "lens": "EF-M18-55mm f/3.5-5.6 IS STM",
+   "focal": "55mm",
+   "aperture": "f/7.1",
+   "shutter": "1/500s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "19846942",
@@ -1743,7 +3151,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Park_of_300_Years_Spb_-_Baltic_Beach_03.jpg",
-  "src": "/photos/19846942.jpg"
+  "src": "/photos/19846942.jpg",
+  "exif": {
+   "camera": "Canon EOS 550D",
+   "focal": "17mm",
+   "aperture": "f/9",
+   "shutter": "1/250s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "15854709",
@@ -1752,7 +3167,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocada_on_black_background_20072011.jpg",
-  "src": "/photos/15854709.jpg"
+  "src": "/photos/15854709.jpg",
+  "exif": {
+   "camera": "Sony DSLR-A380",
+   "focal": "24mm",
+   "aperture": "f/4",
+   "shutter": "1/25s",
+   "iso": "ISO 400"
+  }
  },
  {
   "id": "25478739",
@@ -1761,7 +3183,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calabac%C3%ADn,_M%C3%BAnich,_Alemania,_2013-03-30,_DD_01.JPG",
-  "src": "/photos/25478739.jpg"
+  "src": "/photos/25478739.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark II",
+   "lens": "EF24-105mm f/4L IS USM",
+   "focal": "75mm",
+   "aperture": "f/11",
+   "shutter": "1/200s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "37447947",
@@ -1770,7 +3200,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Gagra,_Pla%C5%BCa_(03).jpg",
-  "src": "/photos/37447947.jpg"
+  "src": "/photos/37447947.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "21mm",
+   "aperture": "f/8",
+   "shutter": "1/160s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "74755810",
@@ -1779,7 +3216,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B5%D0%BC_%D1%81%D1%83%D0%BF%D0%B0_%D0%BE%D0%B4_%D1%82%D0%B8%D0%BA%D0%B2%D0%B8%D1%87%D0%BA%D0%B8_3.jpg",
-  "src": "/photos/74755810.jpg"
+  "src": "/photos/74755810.jpg",
+  "exif": {
+   "camera": "Canon EOS 1100D",
+   "lens": "EF50mm f/1.8 II",
+   "focal": "50mm",
+   "aperture": "f/4.5",
+   "shutter": "1/80s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "43854534",
@@ -1788,7 +3233,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergtocht_van_Vens_naar_Bettex_in_Valle_d%27Aosta_(Itali%C3%AB)._Bomen_langs_bergpad_in_dichte_mist_04.jpg",
-  "src": "/photos/43854534.jpg"
+  "src": "/photos/43854534.jpg",
+  "exif": {
+   "camera": "Canon EOS M",
+   "lens": "EF-M18-55mm f/3.5-5.6 IS STM",
+   "focal": "18mm",
+   "aperture": "f/7.1",
+   "shutter": "1/200s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "37173351",
@@ -1797,7 +3250,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Nowy_Aton,_Widok_z_G%C3%B3ry_Iwerskiej_(04).jpg",
-  "src": "/photos/37173351.jpg"
+  "src": "/photos/37173351.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "19mm",
+   "aperture": "f/10",
+   "shutter": "1/200s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "10065875",
@@ -1806,7 +3266,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antwerp_Central_Station_full_size.jpg",
-  "src": "/photos/10065875.jpg"
+  "src": "/photos/10065875.jpg",
+  "exif": {
+   "camera": "Pentax K20D",
+   "focal": "40mm",
+   "aperture": "f/8",
+   "shutter": "1/250s",
+   "iso": "ISO 400"
+  }
  },
  {
   "id": "42471310",
@@ -1815,7 +3282,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amanecer_en_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-25,_DD_02.JPG",
-  "src": "/photos/42471310.jpg"
+  "src": "/photos/42471310.jpg",
+  "exif": {
+   "camera": "Canon EOS 5DS R",
+   "lens": "EF70-300mm f/4-5.6L IS USM",
+   "focal": "116mm",
+   "aperture": "f/8",
+   "shutter": "1/250s",
+   "iso": "ISO 160"
+  }
  },
  {
   "id": "85063315",
@@ -1824,7 +3299,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Mountains_National_Park_(AU),_Three_Sisters_--_2019_--_2009.jpg",
-  "src": "/photos/85063315.jpg"
+  "src": "/photos/85063315.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-105mm f/4L IS II USM",
+   "focal": "46mm",
+   "aperture": "f/8",
+   "shutter": "1/50s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "36696667",
@@ -1833,7 +3316,15 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boucherie_in_S%C3%A3o_Paulo_City.jpg",
-  "src": "/photos/36696667.jpg"
+  "src": "/photos/36696667.jpg",
+  "exif": {
+   "camera": "Nikon D300",
+   "lens": "35mm f/1.8",
+   "focal": "35mm",
+   "aperture": "f/4.5",
+   "shutter": "1/80s",
+   "iso": "ISO 500"
+  }
  },
  {
   "id": "40466809",
@@ -1842,7 +3333,15 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arauc%C3%A1rias_ao_fundo_Parque_Nacional_da_Serra_da_Bocaina_-_denoise.jpg",
-  "src": "/photos/40466809.jpg"
+  "src": "/photos/40466809.jpg",
+  "exif": {
+   "camera": "Nikon D90",
+   "lens": "18-105mm f/3.5-5.6",
+   "focal": "48mm",
+   "aperture": "f/4.8",
+   "shutter": "1/1000s",
+   "iso": "ISO 500"
+  }
  },
  {
   "id": "93724706",
@@ -1851,7 +3350,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7772.jpg",
-  "src": "/photos/93724706.jpg"
+  "src": "/photos/93724706.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "EF24-105mm f/4L IS II USM",
+   "focal": "78mm",
+   "aperture": "f/8",
+   "shutter": "1/60s",
+   "iso": "ISO 160"
+  }
  },
  {
   "id": "35481186",
@@ -1860,7 +3367,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sch%C3%A4rengarten.jpg",
-  "src": "/photos/35481186.jpg"
+  "src": "/photos/35481186.jpg",
+  "exif": {
+   "camera": "Canon EOS 50D",
+   "lens": "EF70-300mm f/4-5.6 IS USM",
+   "focal": "135mm",
+   "aperture": "f/8",
+   "shutter": "1/400s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "79300402",
@@ -1869,7 +3384,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_-_Parc_national_des_Pyrenees_-_Vall%C3%A9e_de_Gavarnie.jpg",
-  "src": "/photos/79300402.jpg"
+  "src": "/photos/79300402.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark II",
+   "lens": "EF24-70mm f/2.8L USM",
+   "focal": "46mm",
+   "aperture": "f/8",
+   "shutter": "1/125s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "8281938",
@@ -1878,7 +3401,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brazil_Bel%C3%A9m_Las_Docas_02.jpg",
-  "src": "/photos/8281938.jpg"
+  "src": "/photos/8281938.jpg",
+  "exif": {
+   "camera": "Nikon D300",
+   "focal": "18mm",
+   "aperture": "f/7.1",
+   "shutter": "1/200s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "18821123",
@@ -1896,7 +3426,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20201231_Fr%C3%B6ttmaninger_Berg_05.jpg",
-  "src": "/photos/107790738.jpg"
+  "src": "/photos/107790738.jpg",
+  "exif": {
+   "camera": "Nikon D750",
+   "lens": "50mm f/1.8",
+   "focal": "50mm",
+   "aperture": "f/5.6",
+   "shutter": "1/2000s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "76593740",
@@ -1905,7 +3443,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wildpark_--_2019_--_3216-22.jpg",
-  "src": "/photos/76593740.jpg"
+  "src": "/photos/76593740.jpg",
+  "exif": {
+   "camera": "Canon EOS 5D Mark IV",
+   "lens": "20mm F1.4 DG HSM | Art 015",
+   "focal": "20mm",
+   "aperture": "f/10",
+   "shutter": "1/25s",
+   "iso": "ISO 50"
+  }
  },
  {
   "id": "73277786",
@@ -1914,7 +3460,14 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_human_being_holding_a_homegrown_zucchini_in_Quesnel,_British_Columbia_(DSCF5368).jpg",
-  "src": "/photos/73277786.jpg"
+  "src": "/photos/73277786.jpg",
+  "exif": {
+   "camera": "Fujifilm X-E2",
+   "focal": "18mm",
+   "aperture": "f/11",
+   "shutter": "1/85s",
+   "iso": "ISO 400"
+  }
  },
  {
   "id": "49065289",
@@ -1923,7 +3476,14 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_Cogden_Bridge.jpg",
-  "src": "/photos/49065289.jpg"
+  "src": "/photos/49065289.jpg",
+  "exif": {
+   "camera": "Olympus E-M5",
+   "focal": "12mm",
+   "aperture": "f/4",
+   "shutter": "1/2000s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "43854542",
@@ -1932,7 +3492,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergtocht_van_Vens_naar_Bettex_in_Valle_d%27Aosta_(Itali%C3%AB)._Bomen_langs_bergpad_in_dichte_mist_09.jpg",
-  "src": "/photos/43854542.jpg"
+  "src": "/photos/43854542.jpg",
+  "exif": {
+   "camera": "Canon EOS M",
+   "lens": "EF-M18-55mm f/3.5-5.6 IS STM",
+   "focal": "55mm",
+   "aperture": "f/11",
+   "shutter": "1/40s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "40268461",
@@ -1941,7 +3509,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Sokal,_Pola_uprawne_01.JPG",
-  "src": "/photos/40268461.jpg"
+  "src": "/photos/40268461.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "17mm",
+   "aperture": "f/10",
+   "shutter": "1/250s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "119553328",
@@ -1950,7 +3525,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chara_Sands_before_it_rains_-_Kalarsky_District,_Zabaykalsky_Krai,_Siberia.jpg",
-  "src": "/photos/119553328.jpg"
+  "src": "/photos/119553328.jpg",
+  "exif": {
+   "camera": "Nikon D850",
+   "lens": "TAMRON 35-150mm F2.8-4 Di VC OSD A043N",
+   "focal": "92mm",
+   "aperture": "f/11",
+   "shutter": "1/200s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "38617425",
@@ -1968,7 +3551,15 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cardamom_buns.jpg",
-  "src": "/photos/64188199.jpg"
+  "src": "/photos/64188199.jpg",
+  "exif": {
+   "camera": "Sony DSC-RX100",
+   "lens": "28-100mm F1.8-4.9",
+   "focal": "15mm",
+   "aperture": "f/5.6",
+   "shutter": "1/20s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "41882424",
@@ -1977,7 +3568,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dam_at_Jalpa_de_Canovas_2.jpg",
-  "src": "/photos/41882424.jpg"
+  "src": "/photos/41882424.jpg",
+  "exif": {
+   "camera": "Canon EOS 6D",
+   "lens": "EF24-105mm f/4L IS USM",
+   "focal": "105mm",
+   "aperture": "f/5.6",
+   "shutter": "1/200s",
+   "iso": "ISO 400"
+  }
  },
  {
   "id": "40268469",
@@ -1986,7 +3585,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Sokal,_Pola_uprawne_02.JPG",
-  "src": "/photos/40268469.jpg"
+  "src": "/photos/40268469.jpg",
+  "exif": {
+   "camera": "Canon EOS 500D",
+   "focal": "31mm",
+   "aperture": "f/11",
+   "shutter": "1/200s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "124149855",
@@ -1995,7 +3601,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20220921_Fr%C3%B6ttmaning_01.jpg",
-  "src": "/photos/124149855.jpg"
+  "src": "/photos/124149855.jpg",
+  "exif": {
+   "camera": "Nikon D750",
+   "lens": "50mm f/1.8",
+   "focal": "50mm",
+   "aperture": "f/5.6",
+   "shutter": "1/60s",
+   "iso": "ISO 500"
+  }
  },
  {
   "id": "80452402",
@@ -2004,7 +3618,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aconcagua_Provincial_Park_04.jpg",
-  "src": "/photos/80452402.jpg"
+  "src": "/photos/80452402.jpg",
+  "exif": {
+   "camera": "Canon EOS REBEL T4i",
+   "lens": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focal": "19mm",
+   "aperture": "f/5",
+   "shutter": "1/1250s",
+   "iso": "ISO 100"
+  }
  },
  {
   "id": "78830783",
@@ -2013,7 +3635,15 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ansberg_Blickrichtung_S%C3%BCden_120324.jpg",
-  "src": "/photos/78830783.jpg"
+  "src": "/photos/78830783.jpg",
+  "exif": {
+   "camera": "Olympus E-M1MarkII",
+   "lens": "OLYMPUS M.12-100mm F4",
+   "focal": "66mm",
+   "aperture": "f/10",
+   "shutter": "1/250s",
+   "iso": "ISO 200"
+  }
  },
  {
   "id": "53879764",
@@ -2022,6 +3652,14 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chimney_Rock_Trail_Point_Reyes_December_2016_panorama_1.jpg",
-  "src": "/photos/53879764.jpg"
+  "src": "/photos/53879764.jpg",
+  "exif": {
+   "camera": "Nikon D750",
+   "lens": "35mm f/2",
+   "focal": "35mm",
+   "aperture": "f/8",
+   "shutter": "1/200s",
+   "iso": "ISO 100"
+  }
  }
 ]

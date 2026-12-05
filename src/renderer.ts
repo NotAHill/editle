@@ -18,14 +18,15 @@ uniform vec3 u_gain;
 uniform float u_k;
 uniform float u_s;
 uniform float u_split;
+uniform vec4 u_view; // xy = offset, zw = scale of the visible window, in texture space
 varying vec2 v_uv;
 
 vec3 dec(vec3 c) { return mix(c / 12.92, pow((c + 0.055) / 1.055, vec3(2.4)), step(0.04045, c)); }
 vec3 enc(vec3 l) { l = clamp(l, 0.0, 1.0); return mix(12.92 * l, 1.055 * pow(l, vec3(1.0 / 2.4)) - 0.055, step(0.0031308, l)); }
 
 void main() {
-  vec3 c = texture2D(u_img, v_uv).rgb;
-  if (v_uv.x <= u_split) {
+  vec3 c = texture2D(u_img, u_view.xy + v_uv * u_view.zw).rgb;
+  if (v_uv.x <= u_split) { // the split is in screen space, so it stays put while zoomed
     c = enc(dec(c) * u_gain);
     c = (c - 0.5) * u_k + 0.5;
     float L = dot(c, vec3(0.2126, 0.7152, 0.0722));
@@ -36,7 +37,7 @@ void main() {
 
 export class Renderer {
   private gl: WebGLRenderingContext;
-  private u: Record<'gain' | 'k' | 's' | 'split', WebGLUniformLocation>;
+  private u: Record<'gain' | 'k' | 's' | 'split' | 'view', WebGLUniformLocation>;
   private tex: WebGLTexture;
 
   constructor(private canvas: HTMLCanvasElement) {
@@ -66,7 +67,8 @@ export class Renderer {
     gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
 
     const U = (n: string) => gl.getUniformLocation(prog, n)!;
-    this.u = { gain: U('u_gain'), k: U('u_k'), s: U('u_s'), split: U('u_split') };
+    this.u = { gain: U('u_gain'), k: U('u_k'), s: U('u_s'), split: U('u_split'), view: U('u_view') };
+    gl.uniform4f(this.u.view, 0, 0, 1, 1);
 
     this.tex = gl.createTexture()!;
     gl.bindTexture(gl.TEXTURE_2D, this.tex);
@@ -84,6 +86,13 @@ export class Renderer {
     gl.bindTexture(gl.TEXTURE_2D, this.tex);
     gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, src);
+  }
+
+  /** Shows a window onto the photo: `x`, `y` are its left and top edge (0–1), `zoom` its magnification. */
+  setView(x: number, y: number, zoom: number): void {
+    const span = 1 / zoom;
+    // The texture is flipped, so its v axis runs up while `y` runs down.
+    this.gl.uniform4f(this.u.view, x, 1 - y - span, span, span);
   }
 
   /** Draws the photo with edit `e`. Left of `split` (0–1) is edited, right is the original. */

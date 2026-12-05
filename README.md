@@ -17,7 +17,8 @@ npm run dev
 Photos come from Wikimedia Commons: Featured pictures and Quality images under public
 domain, CC0, CC BY or CC BY-SA. They are stored on the external SSD, not in the repo.
 
-1. **Ingest** candidates (downloads 1280px versions and records credit and license):
+1. **Ingest** candidates (downloads 1280px versions and records credit, license and, where the
+   file has it, the camera, lens and settings):
    ```bash
    EDITLE_UA="editle-ingest/0.1 (your site or email)" python3 scripts/ingest_commons.py --per-category 40
    ```
@@ -37,7 +38,8 @@ domain, CC0, CC BY or CC BY-SA. They are stored on the external SSD, not in the 
 ## Licensing
 
 Every photo keeps its author, license and Commons link, and the game shows that credit
-under the photo. CC BY-SA photos require that the scrambled versions shown in the game
+under the photo. The Commons page shows the original, so the daily photo's title only
+becomes a link once the puzzle is over; the author and license are always shown. CC BY-SA photos require that the scrambled versions shown in the game
 are offered under the same license. Say so on the site's about page.
 
 ## How it fits together
@@ -47,6 +49,7 @@ are offered under the same license. Say so on the site's about page.
 | `src/params.ts` | The sliders, their tolerances, and how a guess is judged |
 | `src/renderer.ts` | WebGL shader that applies the edit to the photo |
 | `src/pipeline.ts` | The same colour maths in JS, used for the match score |
+| `src/zoom.ts` | Click, drag, pinch and wheel zoom on the photo |
 | `src/storage.ts` | Daily progress and stats in the browser |
 | `src/main.ts` | The game UI |
 | `scripts/ingest_commons.py` | Pulls photos and credits from Wikimedia Commons |

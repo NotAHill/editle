@@ -84,7 +84,12 @@ def main() -> int:
 
     r = random.Random(args.seed)
     r.shuffle(photos)
-    public = [{**{k: m.get(k, "") for k in PUBLIC_FIELDS}, "src": f"/photos/{m['id']}.jpg"} for m in photos]
+    public = []
+    for m in photos:
+        entry = {**{k: m.get(k, "") for k in PUBLIC_FIELDS}, "src": f"/photos/{m['id']}.jpg"}
+        if m.get("exif"):
+            entry["exif"] = m["exif"]  # camera, lens and settings, where the file has them
+        public.append(entry)
 
     launch = dt.date.fromisoformat(args.launch)
     puzzles = []

@@ -31,7 +31,7 @@
   <main class="work">
     <section class="stage" aria-label="Photo">
       <div class="print" id="print">
-        <canvas id="view" width="900" height="600" aria-label="The photo you are editing"></canvas>
+        <canvas id="view" width="900" height="600" aria-label="The photo you are editing" title="Click to zoom, drag to move around"></canvas>
         <div class="divider" id="divider" hidden></div>
         <figure class="ref" id="ref" hidden><img id="refImg" alt="The original photo, for reference"><span>Reference</span></figure>
         <span class="split-label l" id="labL" hidden>Your edit</span>
@@ -39,7 +39,10 @@
         <div class="loading" id="loading">Loading photo…</div>
       </div>
       <div class="stagebar">
-        <button type="button" class="btn small" id="holdBtn">Hold to see the start</button>
+        <div class="stagebtns">
+          <button type="button" class="btn small" id="zoomBtn" aria-pressed="false">Zoom in</button>
+          <button type="button" class="btn small" id="holdBtn">Hold to see the start</button>
+        </div>
         <div class="compare" id="compareWrap" hidden>
           <label for="compare">Your edit ↔ Original</label>
           <input type="range" id="compare" min="0" max="100" value="50">
@@ -60,7 +63,7 @@
         <button type="button" class="btn primary" id="submitBtn">Submit edit</button>
       </div>
       <div class="board" id="board" aria-label="Your edits so far"></div>
-      <div class="legend"><span><i class="sw hit"></i>Spot on</span><span><i class="sw near"></i>Close</span><span><i class="sw far"></i>Far off</span><span>← → move that slider</span></div>
+      <div class="legend"><span><i class="sw hit"></i>Spot on</span><span><i class="sw near"></i>Close</span><span><i class="sw far"></i>Far off</span><span>← → move that slider</span><span id="loadHint">Tap a row to load that edit</span></div>
 
       <div class="result" id="result" hidden></div>
 

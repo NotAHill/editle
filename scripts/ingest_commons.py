@@ -147,6 +147,66 @@ def flags_for(st: dict) -> list[str]:
     return out
 
 
+def _num(v) -> float | None:
+    """EXIF numbers arrive as 8, 7.1 or a fraction such as "71/10"."""
+    try:
+        if isinstance(v, str) and "/" in v:
+            a, b = v.split("/", 1)
+            return float(a) / float(b) if float(b) else None
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def camera_info(md: dict) -> dict[str, str]:
+    """Tidy camera, lens and settings from a file's EXIF. Missing fields are left out."""
+    out: dict[str, str] = {}
+    text = lambda k: re.sub(r"\s+", " ", str(md.get(k) or "")).strip()
+
+    make, model = text("Make"), re.sub(r"\s*\([^)]*\)", "", text("Model")).strip()
+    if model:
+        brand = make.split(" ")[0] if make else ""
+        if brand.isupper():
+            brand = brand.capitalize()          # NIKON -> Nikon, SONY -> Sony
+        if brand and model.lower().startswith(brand.lower()):
+            model = model[len(brand):].strip()  # "NIKON D300" -> "D300"
+        out["camera"] = f"{brand} {model}".strip()[:60]
+
+    lens = text("Lens") or text("LensModel")
+    if lens and not lens.startswith("0.0") and lens.lower() != "unknown":
+        lens = re.sub(r"(\d)\.0\b", r"\1", lens)              # 18.0-105.0 -> 18-105
+        lens = re.sub(r"\s*-\s*(?=\d)", "-", lens)
+        out["lens"] = re.sub(r"(\d)\s+mm\b", r"\1mm", lens)[:60]
+
+    focal, fnum, shutter, iso = _num(md.get("FocalLength")), _num(md.get("FNumber")), _num(md.get("ExposureTime")), _num(md.get("ISOSpeedRatings"))
+    if focal and focal > 0:
+        out["focal"] = f"{focal:.0f}mm" if focal >= 10 else f"{focal:.1f}".rstrip("0").rstrip(".") + "mm"
+    if fnum and fnum > 0:
+        out["aperture"] = f"f/{fnum:.1f}".rstrip("0").rstrip(".")
+    if shutter and shutter > 0:
+        out["shutter"] = f"{shutter:g}s" if shutter >= 1 else f"1/{round(1 / shutter)}s"
+    if iso and iso > 0:
+        out["iso"] = f"ISO {iso:.0f}"
+    return out
+
+
+def fetch_camera_info(ids: list[str]) -> dict[str, dict[str, str]]:
+    """Camera info for Commons page ids, 50 per request."""
+    out: dict[str, dict[str, str]] = {}
+    for i in range(0, len(ids), 50):
+        params = {
+            "action": "query", "format": "json", "formatversion": "2", "maxlag": "5",
+            "pageids": "|".join(ids[i:i + 50]), "prop": "imageinfo", "iiprop": "metadata",
+        }
+        data = fetch(API + "?" + urllib.parse.urlencode(params))
+        for page in data.get("query", {}).get("pages", []):
+            entries = (page.get("imageinfo") or [{}])[0].get("metadata") or []
+            md = {e["name"]: e["value"] for e in entries if not isinstance(e.get("value"), (list, dict))}
+            out[str(page.get("pageid"))] = camera_info(md)
+        time.sleep(1)
+    return out
+
+
 def load_manifest(path: str) -> dict[str, dict]:
     if not os.path.exists(path):
         return {}
@@ -276,6 +336,14 @@ def main() -> int:
             st = photo_stats(os.path.join(raw, m["id"] + ".jpg"))
             if st:
                 m["stats"], m["flags"] = st, flags_for(st)
+        save_manifest(manifest_path, items)
+
+    todo = [m for m in items.values() if "exif" not in m]
+    if todo:
+        print(f"\nLooking up camera info for {len(todo)} photos")
+        found = fetch_camera_info([m["id"] for m in todo])
+        for m in todo:
+            m["exif"] = found.get(m["id"], {})
         save_manifest(manifest_path, items)
 
     write_contact_sheet(args.out, items)
