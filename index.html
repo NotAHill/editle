@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>edit.le</title>
+  <meta name="description" content="A daily photo-editing puzzle. Fix a scrambled edit with four sliders in five tries.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <h1 class="wordmark">edit<span class="dot" aria-hidden="true"></span>le</h1>
+      <span class="meta" id="meta">Loading…</span>
+    </div>
+    <div class="seg" role="group" aria-label="Mode">
+      <button type="button" id="modeDaily" aria-pressed="true">Daily</button>
+      <button type="button" id="modePractice" aria-pressed="false">Practice</button>
+    </div>
+  </header>
+
+  <details class="howto" id="howto">
+    <summary>How to play</summary>
+    <p>Someone scrambled this photo's edit. <strong>Drag the sliders until it looks right</strong>, then submit. A <span id="goalPct">90</span>% match or better solves it, and you get five edits. After each edit, every slider gets a hint tile: green is spot on, amber is close, grey is far off. The arrow says which way to move.</p>
+  </details>
+
+  <main class="work">
+    <section class="stage" aria-label="Photo">
+      <div class="print" id="print">
+        <canvas id="view" width="900" height="600" aria-label="The photo you are editing"></canvas>
+        <div class="divider" id="divider" hidden></div>
+        <figure class="ref" id="ref" hidden><img id="refImg" alt="The original photo, for reference"><span>Reference</span></figure>
+        <span class="split-label l" id="labL" hidden>Your edit</span>
+        <span class="split-label r" id="labR" hidden>Original</span>
+        <div class="loading" id="loading">Loading photo…</div>
+      </div>
+      <div class="stagebar">
+        <button type="button" class="btn small" id="holdBtn">Hold to see the start</button>
+        <div class="compare" id="compareWrap" hidden>
+          <label for="compare">Your edit ↔ Original</label>
+          <input type="range" id="compare" min="0" max="100" value="50">
+        </div>
+      </div>
+    </section>
+
+    <p class="credit" id="credit"></p>
+
+    <section class="panel" aria-label="Develop panel">
+      <div class="panel-head">
+        <h2>Develop</h2>
+        <span class="count" id="count">Edit 1 of 5</span>
+      </div>
+      <div class="sliders" id="sliders"></div>
+      <div class="actions">
+        <button type="button" class="btn" id="resetBtn">Reset</button>
+        <button type="button" class="btn primary" id="submitBtn">Submit edit</button>
+      </div>
+      <div class="board" id="board" aria-label="Your edits so far"></div>
+      <div class="legend"><span><i class="sw hit"></i>Spot on</span><span><i class="sw near"></i>Close</span><span><i class="sw far"></i>Far off</span><span>← → move that slider</span></div>
+
+      <div class="result" id="result" hidden></div>
+
+      <div class="tools" id="tools" hidden>
+        <div class="row">
+          <button type="button" class="btn small" id="newBtn">New photo</button>
+          <span class="btn small file-btn">Use your own photo<input type="file" id="upload" accept="image/*" aria-label="Use your own photo"></span>
+        </div>
+        <label class="check"><input type="checkbox" id="showRef"> Show the original as a reference</label>
+        <p class="note">Practice is unlimited. Your own photo stays in this browser.</p>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

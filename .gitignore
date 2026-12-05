@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+# Photos live on the external SSD and are copied in at build time.
+public/photos
+.vercel
+.env*

@@ -1,0 +1,667 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>edit.le</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: an editor workspace — the print on the left, the develop panel on the right, all on a deliberately neutral grey surround so the eye isn't biased toward any colour. */
+:root {
+  --bg: #d8d8d8;
+  --surface: #e6e6e6;
+  --raised: #f2f2f2;
+  --fg: #1b1b1b;
+  --muted: #5e5e5e;
+  --line: #bfbfbf;
+  --paper: #fbfbfa;
+  --hit: #3a8c52;
+  --near: #c6941c;
+  --far: #9b9b9b;
+  --on-fill: #ffffff;
+  --focus: #2f6fd6;
+  --display: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #262626; --surface: #2f2f2f; --raised: #393939; --fg: #ececec; --muted: #a2a2a2;
+    --line: #474747; --paper: #f4f4f2; --hit: #4aa565; --near: #d6a52c; --far: #5c5c5c;
+    --on-fill: #ffffff; --focus: #7aa7f2; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #262626; --surface: #2f2f2f; --raised: #393939; --fg: #ececec; --muted: #a2a2a2;
+  --line: #474747; --paper: #f4f4f2; --hit: #4aa565; --near: #d6a52c; --far: #5c5c5c;
+  --on-fill: #ffffff; --focus: #7aa7f2; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+.app {
+  max-width: 1180px; margin: 0 auto;
+  padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 20px;
+}
+
+/* Header */
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
+.brand { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.wordmark { font-family: var(--display); font-weight: 800; font-size: 2.1rem; letter-spacing: -0.03em; line-height: 1; margin: 0; }
+.wordmark .dot { display: inline-block; width: 0.32em; height: 0.32em; background: var(--hit); border-radius: 2px; margin: 0 0.06em; vertical-align: 0.02em; }
+.meta { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); letter-spacing: 0.02em; }
+.seg { display: inline-flex; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 3px; gap: 3px; }
+.seg button { border: 0; background: transparent; padding: 6px 14px; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 0.88rem; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--raised); color: var(--fg); box-shadow: 0 1px 2px rgb(0 0 0 / 0.12); }
+
+.howto { font-size: 0.9rem; color: var(--muted); max-width: 68ch; margin: -6px 0 0; }
+.howto strong { color: var(--fg); font-weight: 600; }
+
+/* Workspace */
+.work { display: grid; grid-template-columns: minmax(0, 1fr) 348px; gap: 24px; align-items: start; }
+@media (max-width: 880px) { .work { grid-template-columns: minmax(0, 1fr); } }
+
+.stage { display: grid; gap: 10px; min-width: 0; }
+.print { background: var(--paper); padding: 10px; border-radius: 2px; box-shadow: 0 1px 3px rgb(0 0 0 / 0.18), 0 8px 24px rgb(0 0 0 / 0.08); position: relative; }
+#view { display: block; width: 100%; height: auto; max-width: 100%; touch-action: none; }
+.ref { position: absolute; right: 20px; bottom: 20px; width: 28%; max-width: 220px; border: 3px solid var(--paper); box-shadow: 0 2px 10px rgb(0 0 0 / 0.35); }
+.ref canvas { display: block; width: 100%; height: auto; }
+.ref span { position: absolute; left: 6px; top: 4px; font-family: var(--mono); font-size: 0.68rem; color: #fff; text-shadow: 0 1px 2px rgb(0 0 0 / 0.7); }
+.split-label { position: absolute; top: 18px; font-family: var(--mono); font-size: 0.72rem; color: #fff; background: rgb(0 0 0 / 0.5); padding: 2px 7px; border-radius: 3px; pointer-events: none; }
+.split-label.l { left: 18px; } .split-label.r { right: 18px; }
+
+.stagebar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+.exif { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); }
+.compare { display: flex; align-items: center; gap: 10px; flex: 1 1 260px; }
+.compare label { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+.compare input { flex: 1; accent-color: var(--fg); }
+
+/* Panel */
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: grid; gap: 18px; min-width: 0; }
+.panel-head { display: flex; align-items: baseline; justify-content: space-between; }
+.panel-head h2 { font-family: var(--display); font-weight: 600; font-size: 1.15rem; margin: 0; letter-spacing: -0.01em; }
+.count { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.sliders { display: grid; gap: 14px; }
+.srow { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 10px; }
+.srow label { font-weight: 600; font-size: 0.9rem; cursor: default; }
+.srow output { font-family: var(--mono); font-size: 0.82rem; font-variant-numeric: tabular-nums; min-width: 6.5ch; text-align: right; }
+.track { grid-column: 1 / -1; position: relative; height: 22px; display: flex; align-items: center; }
+.track::before { content: ""; position: absolute; left: 50%; top: 1px; bottom: 1px; width: 1px; background: var(--muted); opacity: 0.6; }
+.chip { grid-column: 1 / -1; justify-self: start; font-size: 0.76rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; color: var(--on-fill); }
+.chip.hit { background: var(--hit); } .chip.near { background: var(--near); } .chip.far { background: var(--far); color: var(--fg); }
+
+input[type="range"].dev { -webkit-appearance: none; appearance: none; width: 100%; height: 22px; background: transparent; margin: 0; cursor: pointer; position: relative; z-index: 1; }
+input[type="range"].dev::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: var(--grad); }
+input[type="range"].dev::-moz-range-track { height: 6px; border-radius: 3px; background: var(--grad); }
+input[type="range"].dev::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%; background: var(--raised); border: 2px solid var(--fg); margin-top: -5px; box-shadow: 0 1px 3px rgb(0 0 0 / 0.3); }
+input[type="range"].dev::-moz-range-thumb { width: 12px; height: 12px; border-radius: 50%; background: var(--raised); border: 2px solid var(--fg); box-shadow: 0 1px 3px rgb(0 0 0 / 0.3); }
+input[type="range"].dev:disabled { cursor: default; opacity: 0.55; }
+
+.actions { display: flex; gap: 10px; }
+.btn { border: 1px solid var(--line); background: var(--raised); border-radius: 7px; padding: 9px 14px; font-weight: 600; font-size: 0.9rem; cursor: pointer; }
+.btn:hover:not(:disabled) { border-color: var(--muted); }
+.btn:disabled { opacity: 0.5; cursor: default; }
+.btn.primary { flex: 1; background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.btn.small { padding: 6px 10px; font-size: 0.82rem; }
+
+/* Board */
+.board { display: grid; gap: 6px; }
+.brow { display: grid; grid-template-columns: repeat(4, 1fr) 3.6rem; gap: 6px; align-items: center; }
+.bhead { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); text-align: center; }
+.tile { height: 34px; border-radius: 5px; border: 1.5px dashed var(--line); display: grid; place-items: center; font-weight: 700; font-size: 1rem; color: var(--on-fill); }
+.tile.hit { background: var(--hit); border: 0; }
+.tile.near { background: var(--near); border: 0; }
+.tile.far { background: var(--far); border: 0; color: var(--fg); }
+.tile.pop { animation: pop 0.32s ease-out backwards; }
+@keyframes pop { from { transform: scale(0.6); opacity: 0; } }
+.bscore { font-family: var(--mono); font-size: 0.8rem; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.74rem; color: var(--muted); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+
+/* Result */
+.result { display: grid; gap: 12px; border-top: 1px solid var(--line); padding-top: 16px; }
+.result h3 { font-family: var(--display); font-weight: 800; font-size: 1.5rem; margin: 0; letter-spacing: -0.02em; text-wrap: balance; }
+.bigscore { font-family: var(--mono); font-size: 0.9rem; color: var(--muted); }
+.bigscore b { font-size: 1.6rem; color: var(--fg); font-weight: 600; }
+.breakdown { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; font-size: 0.84rem; }
+.breakdown li { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; font-variant-numeric: tabular-nums; }
+.breakdown .k { color: var(--muted); }
+.breakdown .v { font-family: var(--mono); font-size: 0.8rem; }
+.share { width: 100%; font-family: var(--mono); font-size: 0.8rem; background: var(--raised); border: 1px solid var(--line); border-radius: 6px; padding: 8px; resize: none; color: var(--fg); }
+
+.tools { display: grid; gap: 10px; border-top: 1px solid var(--line); padding-top: 16px; }
+.tools .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.check { display: flex; align-items: center; gap: 8px; font-size: 0.88rem; cursor: pointer; }
+.check input { accent-color: var(--fg); width: 16px; height: 16px; }
+.file-btn { position: relative; overflow: hidden; }
+.file-btn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.note { font-size: 0.78rem; color: var(--muted); margin: 0; }
+
+.toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--fg); color: var(--bg); padding: 8px 16px; border-radius: 8px; font-size: 0.88rem; font-weight: 600; box-shadow: 0 6px 20px rgb(0 0 0 / 0.25); z-index: 20; }
+
+@media (prefers-reduced-motion: reduce) { .tile.pop { animation: none; } }
+</style>
+
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <h1 class="wordmark">edit<span class="dot" aria-hidden="true"></span>le</h1>
+      <span class="meta" id="meta">Daily #1</span>
+    </div>
+    <div class="seg" role="group" aria-label="Mode">
+      <button type="button" id="modeDaily" aria-pressed="true">Daily</button>
+      <button type="button" id="modePractice" aria-pressed="false">Practice</button>
+    </div>
+  </header>
+
+  <p class="howto">Someone scrambled this photo's edit. <strong>Drag the sliders until it looks right</strong>, then submit. Each slider gets a tile: green is spot on, amber is close, grey is far off. The arrow says which way to move. You get five edits.</p>
+
+  <main class="work">
+    <section class="stage" aria-label="Photo">
+      <div class="print" id="print">
+        <canvas id="view" width="900" height="600" aria-label="The photo you are editing"></canvas>
+        <div class="ref" id="ref" hidden><canvas id="refCanvas"></canvas><span>Reference</span></div>
+        <span class="split-label l" id="labL" hidden>Your edit</span>
+        <span class="split-label r" id="labR" hidden>Original</span>
+      </div>
+      <div class="stagebar">
+        <span class="exif" id="exif">Alpine morning · 900×600 · sRGB</span>
+        <button type="button" class="btn small" id="holdBtn">Hold to see the start</button>
+        <div class="compare" id="compareWrap" hidden>
+          <label for="compare">Your edit ↔ Original</label>
+          <input type="range" id="compare" min="0" max="100" value="50">
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Develop panel">
+      <div class="panel-head">
+        <h2>Develop</h2>
+        <span class="count" id="count">Edit 1 of 5</span>
+      </div>
+      <div class="sliders" id="sliders"></div>
+      <div class="actions">
+        <button type="button" class="btn" id="resetBtn">Reset</button>
+        <button type="button" class="btn primary" id="submitBtn">Submit edit</button>
+      </div>
+      <div class="board" id="board" aria-label="Your edits so far"></div>
+      <div class="legend"><span><i style="background:var(--hit)"></i>Spot on</span><span><i style="background:var(--near)"></i>Close</span><span><i style="background:var(--far)"></i>Far off</span><span>← → move that slider</span></div>
+
+      <div class="result" id="result" hidden></div>
+
+      <div class="tools" id="tools" hidden>
+        <div class="row">
+          <button type="button" class="btn small" id="newBtn">New photo</button>
+          <span class="btn small file-btn">Use your own photo<input type="file" id="upload" accept="image/*" aria-label="Use your own photo"></span>
+        </div>
+        <label class="check"><input type="checkbox" id="showRef"> Show the original as a reference</label>
+        <p class="note">Practice photos are random and unlimited. Your own photo stays in this browser.</p>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+(() => {
+const MAX_EDITS = 5;
+const LAUNCH = new Date(2026, 10, 30); // puzzle #1
+
+const PARAMS = [
+  { key: 'exposure', label: 'Exposure', short: 'Exp', min: -2, max: 2, step: 0.05, tol: 0.15, near: 0.45,
+    range: [0.35, 1.3], fmt: v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2) + ' EV',
+    hi: 'too bright', lo: 'too dark', grad: 'linear-gradient(90deg,#141414,#f4f4f4)' },
+  { key: 'contrast', label: 'Contrast', short: 'Con', min: -60, max: 60, step: 1, tol: 6, near: 16,
+    range: [12, 40], fmt: v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v),
+    hi: 'too punchy', lo: 'too flat', grad: 'linear-gradient(90deg,#9c9c9c,#7c7c7c 50%,#0e0e0e 50.5%,#fafafa)' },
+  { key: 'temp', label: 'Temperature', short: 'Temp', min: -60, max: 60, step: 1, tol: 5, near: 14,
+    range: [12, 40], fmt: v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v),
+    hi: 'too warm', lo: 'too cool', grad: 'linear-gradient(90deg,#3f7ad6,#e6e6e6 50%,#e2a935)' },
+  { key: 'sat', label: 'Saturation', short: 'Sat', min: -60, max: 60, step: 1, tol: 7, near: 18,
+    range: [15, 42], fmt: v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v),
+    hi: 'too vivid', lo: 'too muted', grad: 'linear-gradient(90deg,#8c8c8c,#b0748a 50%,#ff2a6a 80%,#ff8a00)' },
+];
+
+/* ---------- colour pipeline ---------- */
+const DEC = new Float32Array(256);
+for (let i = 0; i < 256; i++) { const c = i / 255; DEC[i] = c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); }
+const EN = 16384, ENC = new Float32Array(EN + 1);
+for (let i = 0; i <= EN; i++) { const l = i / EN; ENC[i] = l <= 0.0031308 ? 12.92 * l : 1.055 * Math.pow(l, 1 / 2.4) - 0.055; }
+
+function makeOp(e) {
+  const ex = Math.pow(2, e.exposure), t = (e.temp / 100) * 0.45;
+  return { rg: ex * (1 + t), gg: ex * (1 + t * 0.08), bg: ex * (1 - t), k: Math.pow(2, e.contrast / 60), s: Math.max(0, 1 + e.sat / 100) };
+}
+function px(op, R, G, B, out) {
+  let r = DEC[R] * op.rg, g = DEC[G] * op.gg, b = DEC[B] * op.bg;
+  r = r <= 0 ? 0 : r >= 1 ? 1 : ENC[(r * EN + 0.5) | 0];
+  g = g <= 0 ? 0 : g >= 1 ? 1 : ENC[(g * EN + 0.5) | 0];
+  b = b <= 0 ? 0 : b >= 1 ? 1 : ENC[(b * EN + 0.5) | 0];
+  r = (r - 0.5) * op.k + 0.5; g = (g - 0.5) * op.k + 0.5; b = (b - 0.5) * op.k + 0.5;
+  const L = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  out[0] = L + (r - L) * op.s; out[1] = L + (g - L) * op.s; out[2] = L + (b - L) * op.s;
+}
+function renderInto(src, dst, e) {
+  const op = makeOp(e), o = [0, 0, 0], s = src.data, d = dst.data;
+  for (let i = 0; i < s.length; i += 4) {
+    px(op, s[i], s[i + 1], s[i + 2], o);
+    d[i] = o[0] * 255 + 0.5; d[i + 1] = o[1] * 255 + 0.5; d[i + 2] = o[2] * 255 + 0.5; d[i + 3] = 255;
+  }
+}
+const f3 = t => t > 0.008856 ? Math.cbrt(t) : 7.787 * t + 16 / 116;
+function lab(r, g, b) { // linear
+  const fx = f3((0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.95047), fy = f3(0.2126 * r + 0.7152 * g + 0.0722 * b), fz = f3((0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.08883);
+  return [116 * fy - 16, 500 * (fx - fy), 200 * (fy - fz)];
+}
+const toLin = v => { v = v < 0 ? 0 : v > 1 ? 1 : v; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); };
+// Perceptual match: mean ΔE (CIE76) between the edit and the original, sampled on a grid.
+function matchScore(src, e) {
+  const op = makeOp(e), o = [0, 0, 0], s = src.data, w = src.width, h = src.height;
+  const stride = Math.max(2, Math.round(Math.sqrt(w * h / 40000)));
+  let sum = 0, n = 0;
+  for (let y = 0; y < h; y += stride) for (let x = 0; x < w; x += stride) {
+    const i = (y * w + x) * 4;
+    px(op, s[i], s[i + 1], s[i + 2], o);
+    const a = lab(toLin(o[0]), toLin(o[1]), toLin(o[2])), b = lab(DEC[s[i]], DEC[s[i + 1]], DEC[s[i + 2]]);
+    sum += Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]); n++;
+  }
+  const dE = sum / n;
+  return Math.max(0, Math.min(100, Math.round(100 * Math.exp(-dE / 25))));
+}
+
+/* ---------- seeded randomness ---------- */
+function rng(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function makeScramble(R) {
+  const s = {};
+  for (const p of PARAMS) {
+    const mag = p.range[0] + R() * (p.range[1] - p.range[0]);
+    s[p.key] = Math.round((R() < 0.5 ? -mag : mag) / p.step) * p.step;
+  }
+  return s;
+}
+
+/* ---------- procedural photographs ---------- */
+const SCENES = [
+  { name: 'Alpine morning', skyTop: '#2c5ea6', skyHz: '#cfe1ef', sun: [0.78, 0.17], sunCol: '255,246,226', cloud: '255,255,255', clouds: 5,
+    mtn: ['#a3b7cb', '#6c869f', '#43586d'], snow: '#f2f5f8', water: ['#86a3be', '#2c4865'], meadow: ['#6f9c3f', '#2e5a1e'],
+    wall: '#ebe7de', roof: '#a63a2a', trim: '#f7f5ef', pine: '#1f3b27', rock: '#8c8c88' },
+  { name: 'Golden hour', skyTop: '#46699f', skyHz: '#f3c690', sun: [0.24, 0.45], sunCol: '255,236,192', cloud: '255,226,200', clouds: 3,
+    mtn: ['#b79da8', '#7f6c84', '#4b4058'], snow: '#f7ebe2', water: ['#cfa98c', '#383d5a'], meadow: ['#999640', '#4e5320'],
+    wall: '#efe2cd', roof: '#6e3927', trim: '#f8f0e2', pine: '#263321', rock: '#8e857b' },
+  { name: 'Overcast fjord', skyTop: '#8d9aa5', skyHz: '#e0e5e9', sun: null, sunCol: '255,255,255', cloud: '240,242,244', clouds: 9,
+    mtn: ['#8895a0', '#5b6a75', '#35434c'], snow: '#e9eef1', water: ['#8b9aa4', '#36454f'], meadow: ['#5c8751', '#2b4a2a'],
+    wall: '#a22f27', roof: '#3b3b3c', trim: '#f2f2ef', pine: '#1c3324', rock: '#808285' },
+];
+function hex(h) { const n = parseInt(h.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
+function mix(a, b, t) { const A = hex(a), B = hex(b); return `rgb(${A.map((v, i) => Math.round(v + (B[i] - v) * t)).join(',')})`; }
+
+function drawScene(sc, seed, W = 900, H = 600) {
+  const R = rng(seed), c = document.createElement('canvas'); c.width = W; c.height = H;
+  const x = c.getContext('2d'), hz = H * 0.58;
+  // sky
+  let g = x.createLinearGradient(0, 0, 0, hz); g.addColorStop(0, sc.skyTop); g.addColorStop(1, sc.skyHz);
+  x.fillStyle = g; x.fillRect(0, 0, W, hz + 2);
+  if (sc.sun) {
+    const [sx, sy] = [sc.sun[0] * W, sc.sun[1] * H];
+    g = x.createRadialGradient(sx, sy, 0, sx, sy, W * 0.5); g.addColorStop(0, `rgba(${sc.sunCol},0.9)`); g.addColorStop(0.12, `rgba(${sc.sunCol},0.45)`); g.addColorStop(1, `rgba(${sc.sunCol},0)`);
+    x.fillStyle = g; x.fillRect(0, 0, W, hz + 2);
+    x.fillStyle = 'rgba(255,255,250,0.95)'; x.beginPath(); x.arc(sx, sy, 16, 0, 7); x.fill();
+  }
+  // clouds
+  for (let i = 0; i < sc.clouds; i++) {
+    const cx = R() * W, cy = 20 + R() * hz * 0.55, s = 40 + R() * 80;
+    for (let j = 0; j < 7; j++) {
+      const bx = cx + (R() - 0.5) * s * 2.2, by = cy + (R() - 0.5) * s * 0.35, r = s * (0.45 + R() * 0.5);
+      g = x.createRadialGradient(bx, by, 0, bx, by, r); g.addColorStop(0, `rgba(${sc.cloud},0.55)`); g.addColorStop(1, `rgba(${sc.cloud},0)`);
+      x.fillStyle = g; x.fillRect(bx - r, by - r, r * 2, r * 2);
+    }
+  }
+  // mountains
+  const N = 129;
+  function ridge(top, bottom, rough) {
+    const ys = new Array(N);
+    for (let i = 0; i < N; i += 16) ys[i] = top + Math.pow(R(), 0.8) * (bottom - top);
+    let step = 16, amp = (bottom - top) * 0.45;
+    while (step > 1) { const h2 = step / 2; for (let i = h2; i < N; i += step) ys[i] = (ys[i - h2] + ys[i + h2]) / 2 + (R() - 0.5) * amp; amp *= rough; step = h2; }
+    return ys.map(y => Math.max(top - 30, Math.min(bottom + 8, y)));
+  }
+  const layers = [
+    { ys: ridge(hz - H * 0.36, hz - H * 0.12, 0.56), col: sc.mtn[0], snow: true },
+    { ys: ridge(hz - H * 0.25, hz - H * 0.06, 0.58), col: sc.mtn[1], snow: true },
+    { ys: ridge(hz - H * 0.12, hz - H * 0.01, 0.6), col: sc.mtn[2], snow: false },
+  ];
+  function drawLayers(withSnow) {
+    for (const L of layers) {
+      x.beginPath(); x.moveTo(0, hz + 2);
+      L.ys.forEach((y, i) => x.lineTo(i / (N - 1) * W, y)); x.lineTo(W, hz + 2); x.closePath();
+      const top = Math.min(...L.ys);
+      g = x.createLinearGradient(0, top, 0, hz); g.addColorStop(0, mix(L.col, '#ffffff', 0.1)); g.addColorStop(1, mix(L.col, sc.skyHz, 0.25));
+      x.fillStyle = g; x.fill();
+      if (withSnow && L.snow) {
+        const snowLine = top + (hz - top) * 0.32;
+        x.beginPath();
+        L.ys.forEach((y, i) => x.lineTo(i / (N - 1) * W, y));
+        for (let i = N - 1; i >= 0; i--) { const y = L.ys[i]; x.lineTo(i / (N - 1) * W, y + Math.max(0, snowLine - y) * (0.6 + 0.22 * Math.sin(i * 0.41) + 0.1 * Math.sin(i * 1.13))); }
+        x.closePath(); x.fillStyle = sc.snow; x.globalAlpha = 0.92; x.fill(); x.globalAlpha = 1;
+      }
+    }
+  }
+  drawLayers(true);
+  g = x.createLinearGradient(0, hz - 70, 0, hz); g.addColorStop(0, hexA(sc.skyHz, 0)); g.addColorStop(1, hexA(sc.skyHz, 0.55));
+  x.fillStyle = g; x.fillRect(0, hz - 70, W, 72);
+  // water + reflection
+  g = x.createLinearGradient(0, hz, 0, H); g.addColorStop(0, sc.water[0]); g.addColorStop(1, sc.water[1]);
+  x.fillStyle = g; x.fillRect(0, hz, W, H - hz);
+  x.save(); x.beginPath(); x.rect(0, hz, W, H - hz); x.clip(); x.translate(0, 2 * hz); x.scale(1, -1); x.globalAlpha = 0.3; drawLayers(true); x.restore(); x.globalAlpha = 1;
+  for (let i = 0; i < 160; i++) {
+    const y = hz + Math.pow(R(), 1.6) * (H - hz), len = 15 + R() * 110, x0 = R() * W;
+    x.strokeStyle = `rgba(255,255,255,${0.05 + R() * 0.12})`; x.lineWidth = 1; x.beginPath(); x.moveTo(x0, y); x.lineTo(x0 + len, y); x.stroke();
+  }
+  if (sc.sun) for (let i = 0; i < 90; i++) {
+    const y = hz + 4 + R() * (H - hz) * 0.6, x0 = sc.sun[0] * W + (R() - 0.5) * (30 + (y - hz) * 0.5);
+    x.strokeStyle = `rgba(${sc.sunCol},${0.2 + R() * 0.4})`; x.lineWidth = 1.5; x.beginPath(); x.moveTo(x0 - 8, y); x.lineTo(x0 + 8 + R() * 14, y); x.stroke();
+  }
+  // far shoreline trees
+  x.fillStyle = mix(sc.pine, sc.skyHz, 0.45);
+  for (let xx = 0; xx < W; xx += 3 + R() * 5) { const h = 5 + R() * 12; x.beginPath(); x.moveTo(xx - h * 0.3, hz + 1); x.lineTo(xx, hz + 1 - h); x.lineTo(xx + h * 0.3, hz + 1); x.fill(); }
+  // meadow
+  const edge = xx => H * 0.8 - (xx / W) * H * 0.1 + Math.sin(xx / 70 + seed) * 6 + Math.sin(xx / 23) * 2;
+  x.beginPath(); x.moveTo(0, H); for (let xx = 0; xx <= W; xx += 6) x.lineTo(xx, edge(xx)); x.lineTo(W, H); x.closePath();
+  g = x.createLinearGradient(0, H * 0.68, 0, H); g.addColorStop(0, sc.meadow[0]); g.addColorStop(1, sc.meadow[1]); x.fillStyle = g; x.fill();
+  x.strokeStyle = hexA(sc.rock, 0.7); x.lineWidth = 4; x.beginPath(); for (let xx = 0; xx <= W; xx += 6) x.lineTo(xx, edge(xx) + 1); x.stroke();
+  for (let i = 0; i < 2600; i++) {
+    const xx = R() * W, e = edge(xx), y = e + 4 + R() * (H - e), len = 2 + (y - e) / (H - e) * 9 * R();
+    x.strokeStyle = mix(sc.meadow[0], sc.meadow[1], R()); x.globalAlpha = 0.7; x.lineWidth = 1;
+    x.beginPath(); x.moveTo(xx, y); x.lineTo(xx + (R() - 0.5) * 3, y - len); x.stroke();
+  }
+  x.globalAlpha = 1;
+  // rocks
+  for (let i = 0; i < 6; i++) {
+    const rx = R() * W * 0.55 + 20, ry = edge(rx) + 6 + R() * 18, rw = 10 + R() * 26, rh = rw * (0.45 + R() * 0.2);
+    x.fillStyle = 'rgba(0,0,0,0.22)'; x.beginPath(); x.ellipse(rx + 3, ry + rh * 0.5, rw, rh * 0.35, 0, 0, 7); x.fill();
+    x.fillStyle = sc.rock; x.beginPath(); x.ellipse(rx, ry, rw, rh, 0, Math.PI, 0); x.lineTo(rx + rw, ry + rh * 0.3); x.lineTo(rx - rw, ry + rh * 0.3); x.fill();
+    x.fillStyle = mix(sc.rock, '#ffffff', 0.35); x.beginPath(); x.ellipse(rx - rw * 0.3, ry - rh * 0.5, rw * 0.4, rh * 0.25, -0.3, 0, 7); x.fill();
+  }
+  // cabin
+  const cx = W * (0.56 + R() * 0.12), by = edge(cx) + 26, w = 118;
+  x.fillStyle = 'rgba(0,0,0,0.25)'; x.beginPath(); x.ellipse(cx + w * 0.4, by + 3, w * 0.85, 7, 0, 0, 7); x.fill();
+  x.fillStyle = sc.wall; x.fillRect(cx, by - 56, w, 56);
+  x.fillStyle = mix(sc.wall, '#000000', 0.16); x.beginPath(); x.moveTo(cx - 48, by); x.lineTo(cx - 48, by - 56); x.lineTo(cx - 24, by - 86); x.lineTo(cx, by - 56); x.lineTo(cx, by); x.closePath(); x.fill();
+  x.fillStyle = '#4a4a4a'; x.fillRect(cx + w - 40, by - 104, 12, 30);
+  x.fillStyle = sc.roof; x.beginPath(); x.moveTo(cx - 26, by - 89); x.lineTo(cx + w - 6, by - 89); x.lineTo(cx + w + 14, by - 52); x.lineTo(cx + 4, by - 52); x.closePath(); x.fill();
+  x.strokeStyle = mix(sc.roof, '#000000', 0.3); x.lineWidth = 5; x.lineCap = 'round'; x.beginPath(); x.moveTo(cx - 52, by - 53); x.lineTo(cx - 26, by - 89); x.lineTo(cx + 4, by - 52); x.stroke();
+  for (const wx of [cx + 20, cx + 70]) {
+    x.fillStyle = '#28303a'; x.fillRect(wx, by - 42, 20, 18);
+    x.strokeStyle = sc.trim; x.lineWidth = 2.5; x.strokeRect(wx, by - 42, 20, 18); x.beginPath(); x.moveTo(wx + 10, by - 42); x.lineTo(wx + 10, by - 24); x.stroke();
+    x.strokeStyle = 'rgba(255,255,255,0.35)'; x.lineWidth = 1; x.beginPath(); x.moveTo(wx + 3, by - 28); x.lineTo(wx + 8, by - 39); x.stroke();
+  }
+  x.fillStyle = mix(sc.roof, '#000000', 0.35); x.fillRect(cx - 32, by - 36, 15, 36);
+  x.strokeStyle = sc.trim; x.lineWidth = 2; x.strokeRect(cx - 32, by - 36, 15, 36);
+  // pines
+  function pine(px0, base, h) {
+    x.fillStyle = '#3d2c20'; x.fillRect(px0 - h * 0.02, base - h * 0.12, h * 0.04, h * 0.14);
+    const tiers = 5;
+    for (let t = 0; t < tiers; t++) {
+      const ty = base - h * 0.1 - t * h * 0.17, tw = h * 0.28 * (1 - t / (tiers + 1)), th = h * 0.3;
+      x.fillStyle = mix(sc.pine, '#000000', 0.1 + R() * 0.15); x.beginPath(); x.moveTo(px0 - tw, ty); x.lineTo(px0, ty - th); x.lineTo(px0 + tw, ty); x.fill();
+      x.fillStyle = mix(sc.pine, '#ffffff', 0.08); x.beginPath(); x.moveTo(px0 - tw, ty); x.lineTo(px0, ty - th); x.lineTo(px0 - tw * 0.1, ty); x.fill();
+    }
+  }
+  for (let i = 0; i < 3; i++) { const p = cx + w + 30 + i * 34 + R() * 20; pine(p, edge(p) + 30 + R() * 10, 90 + R() * 50); }
+  for (let i = 0; i < 4; i++) { const p = 10 + i * 55 + R() * 30; pine(p, H + 10 - R() * 30, 190 + R() * 90); }
+  // vignette
+  g = x.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, W * 0.65); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.28)');
+  x.fillStyle = g; x.fillRect(0, 0, W, H);
+  // grain
+  const id = x.getImageData(0, 0, W, H), d = id.data;
+  for (let i = 0; i < d.length; i += 4) { const n = (R() + R() - 1) * 9; d[i] += n; d[i + 1] += n; d[i + 2] += n; }
+  return id;
+}
+function hexA(h, a) { const [r, g, b] = hex(h); return `rgba(${r},${g},${b},${a})`; }
+
+/* ---------- DOM ---------- */
+const $ = id => document.getElementById(id);
+const view = $('view'), vctx = view.getContext('2d');
+const work = { buf: null, a: null, b: null };
+let S = null; // game state
+let raf = 0, holding = false;
+
+function buildSliders() {
+  $('sliders').innerHTML = PARAMS.map(p => `
+    <div class="srow" id="row-${p.key}">
+      <label for="s-${p.key}">${p.label}</label>
+      <output id="o-${p.key}" for="s-${p.key}">0</output>
+      <div class="track"><input class="dev" type="range" id="s-${p.key}" min="${p.min}" max="${p.max}" step="${p.step}" value="0" style="--grad:${p.grad}"></div>
+      <span class="chip" id="c-${p.key}" hidden></span>
+    </div>`).join('');
+  for (const p of PARAMS) {
+    const el = $('s-' + p.key);
+    el.addEventListener('input', () => { S.sl[p.key] = +el.value; $('o-' + p.key).textContent = p.fmt(S.sl[p.key]); schedule(); saveDaily(); });
+    el.addEventListener('dblclick', () => { el.value = 0; el.dispatchEvent(new Event('input')); });
+  }
+}
+
+function eff(sl) { const e = {}; for (const p of PARAMS) e[p.key] = S.scr[p.key] + sl[p.key]; return e; }
+function judge(sl) {
+  const e = eff(sl);
+  return PARAMS.map(p => {
+    const v = e[p.key], a = Math.abs(v);
+    const state = a <= p.tol + 1e-9 ? 'hit' : a <= p.near + 1e-9 ? 'near' : 'far';
+    return { state, arrow: state === 'hit' ? '✓' : v > 0 ? '←' : '→', hint: state === 'hit' ? 'spot on' : (v > 0 ? p.hi : p.lo) };
+  });
+}
+
+function schedule() { if (!raf) raf = requestAnimationFrame(draw); }
+function draw() {
+  raf = 0;
+  if (!S) return;
+  const o = S.orig;
+  if (view.width !== o.width || view.height !== o.height) { view.width = o.width; view.height = o.height; }
+  if (S.done) { drawCompare(); return; }
+  if (!work.buf || work.buf.width !== o.width || work.buf.height !== o.height) work.buf = new ImageData(o.width, o.height);
+  const zero = Object.fromEntries(PARAMS.map(p => [p.key, 0]));
+  renderInto(o, work.buf, eff(holding ? zero : S.sl));
+  vctx.putImageData(work.buf, 0, 0);
+}
+function prepCompare() {
+  const o = S.orig, last = S.guesses[S.guesses.length - 1];
+  const mk = () => { const c = document.createElement('canvas'); c.width = o.width; c.height = o.height; return c; };
+  work.a = mk(); work.b = mk();
+  const buf = new ImageData(o.width, o.height);
+  renderInto(o, buf, eff(last ? last.sl : S.sl)); work.a.getContext('2d').putImageData(buf, 0, 0);
+  work.b.getContext('2d').putImageData(o, 0, 0);
+}
+function drawCompare() {
+  if (!work.a) prepCompare();
+  const w = view.width, h = view.height, sx = Math.round(w * $('compare').value / 100);
+  vctx.drawImage(work.a, 0, 0);
+  vctx.save(); vctx.beginPath(); vctx.rect(sx, 0, w - sx, h); vctx.clip(); vctx.drawImage(work.b, 0, 0); vctx.restore();
+  vctx.fillStyle = '#ffffff'; vctx.fillRect(sx - 1, 0, 2, h);
+  vctx.beginPath(); vctx.arc(sx, h / 2, 14, 0, 7); vctx.fill();
+  vctx.fillStyle = '#222'; vctx.font = 'bold 13px system-ui'; vctx.textAlign = 'center'; vctx.textBaseline = 'middle'; vctx.fillText('↔', sx, h / 2 + 1);
+}
+
+function renderBoard() {
+  let html = `<div class="brow">${PARAMS.map(p => `<span class="bhead">${p.short}</span>`).join('')}<span class="bhead" style="text-align:right">Match</span></div>`;
+  for (let r = 0; r < MAX_EDITS; r++) {
+    const g = S.guesses[r];
+    const fresh = g && r === S.guesses.length - 1 && S.justSubmitted;
+    html += `<div class="brow">${PARAMS.map((p, i) => g
+      ? `<span class="tile ${g.tiles[i].state}${fresh ? ' pop' : ''}" style="animation-delay:${i * 90}ms" title="${p.label}: ${g.tiles[i].hint}" aria-label="${p.label}: ${g.tiles[i].hint}">${g.tiles[i].arrow}</span>`
+      : `<span class="tile" aria-hidden="true"></span>`).join('')}<span class="bscore">${g ? g.score + '%' : ''}</span></div>`;
+  }
+  $('board').innerHTML = html;
+  S.justSubmitted = false;
+}
+function renderChips() {
+  const last = S.guesses[S.guesses.length - 1];
+  PARAMS.forEach((p, i) => {
+    const c = $('c-' + p.key);
+    if (!last || S.done) { c.hidden = true; return; }
+    const t = last.tiles[i];
+    c.hidden = false; c.className = 'chip ' + t.state;
+    c.textContent = t.state === 'hit' ? 'Spot on' : `${cap(t.hint)}  ${t.arrow}`;
+  });
+}
+const cap = s => s[0].toUpperCase() + s.slice(1);
+
+function syncSliders() {
+  for (const p of PARAMS) {
+    const el = $('s-' + p.key); el.value = S.sl[p.key]; el.disabled = S.done;
+    $('o-' + p.key).textContent = p.fmt(S.sl[p.key]);
+  }
+}
+function renderAll() {
+  const daily = S.mode === 'daily';
+  $('modeDaily').setAttribute('aria-pressed', daily); $('modePractice').setAttribute('aria-pressed', !daily);
+  $('meta').textContent = daily ? `Daily #${S.no} · ${new Date().toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' })}` : 'Practice · unlimited';
+  $('exif').textContent = `${S.name} · ${S.orig.width}×${S.orig.height} · sRGB`;
+  $('count').textContent = S.done ? (S.won ? `Solved in ${S.guesses.length}` : 'Out of edits') : `Edit ${S.guesses.length + 1} of ${MAX_EDITS}`;
+  $('submitBtn').disabled = S.done; $('resetBtn').disabled = S.done;
+  $('holdBtn').hidden = S.done;
+  $('compareWrap').hidden = !S.done; $('labL').hidden = !S.done; $('labR').hidden = !S.done;
+  $('tools').hidden = daily;
+  $('ref').hidden = !(S.mode === 'practice' && S.showRef && !S.done);
+  $('showRef').checked = !!S.showRef;
+  syncSliders(); renderBoard(); renderChips(); renderResult(); schedule();
+}
+
+function renderResult() {
+  const el = $('result');
+  if (!S.done) { el.hidden = true; return; }
+  const last = S.guesses[S.guesses.length - 1];
+  const items = PARAMS.map((p, i) => {
+    const fix = -S.scr[p.key];
+    return `<li><span class="k">${p.label}</span><span class="v">you ${p.fmt(last.sl[p.key])}</span><span class="v">fix ${p.fmt(fix)}</span></li>`;
+  }).join('');
+  el.hidden = false;
+  el.innerHTML = `
+    <h3>${S.won ? (S.guesses.length === 1 ? 'First try. Sharp eye.' : `Developed in ${S.guesses.length}.`) : 'Out of edits.'}</h3>
+    <div class="bigscore"><b>${last.score}%</b> match to the original</div>
+    <ul class="breakdown">${items}</ul>
+    <textarea class="share" id="shareText" rows="${S.guesses.length + 2}" readonly aria-label="Your result to share">${shareText()}</textarea>
+    <div class="actions">
+      <button type="button" class="btn primary" id="copyBtn">Copy result</button>
+      ${S.mode === 'practice' ? '<button type="button" class="btn" id="againBtn">New photo</button>' : '<button type="button" class="btn" id="practiceBtn">Practice</button>'}
+    </div>`;
+  $('copyBtn').onclick = copyShare;
+  if ($('againBtn')) $('againBtn').onclick = () => newPractice();
+  if ($('practiceBtn')) $('practiceBtn').onclick = () => setMode('practice');
+}
+function shareText() {
+  const last = S.guesses[S.guesses.length - 1];
+  const head = S.mode === 'daily' ? `edit.le #${S.no}` : 'edit.le practice';
+  const em = { hit: '🟩', near: '🟨', far: '⬜' };
+  return `${head}  ${S.won ? S.guesses.length : 'X'}/${MAX_EDITS} · ${last.score}% match\n` + S.guesses.map(g => g.tiles.map(t => em[t.state]).join('')).join('\n');
+}
+function copyShare() {
+  const t = shareText();
+  const fallback = () => { const ta = $('shareText'); ta.focus(); ta.select(); toast('Selected. Press Copy to copy it.'); };
+  try { navigator.clipboard.writeText(t).then(() => toast('Result copied'), fallback); } catch (e) { fallback(); }
+}
+let toastT = 0;
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, 1800); }
+
+function submit() {
+  if (!S || S.done) return;
+  const sl = { ...S.sl };
+  const tiles = judge(sl), score = matchScore(S.orig, eff(sl));
+  S.guesses.push({ sl, tiles, score });
+  S.justSubmitted = true;
+  S.won = tiles.every(t => t.state === 'hit');
+  S.done = S.won || S.guesses.length >= MAX_EDITS;
+  if (S.done) { work.a = null; $('compare').value = 50; }
+  saveDaily(); renderAll();
+  if (!S.done) toast(`${score}% match. ${MAX_EDITS - S.guesses.length} edits left.`);
+}
+
+/* ---------- puzzles ---------- */
+function todayNo() { const t = new Date(); t.setHours(0, 0, 0, 0); return Math.max(1, Math.round((t - LAUNCH) / 864e5) + 1); }
+function zeros() { return Object.fromEntries(PARAMS.map(p => [p.key, 0])); }
+function newDaily() {
+  const no = todayNo(), seed = no * 7919 + 13, sc = SCENES[(no - 1) % SCENES.length];
+  S = { mode: 'daily', no, name: sc.name, orig: drawScene(sc, seed), scr: makeScramble(rng(seed ^ 0x5bd1e995)), sl: zeros(), guesses: [], done: false, won: false };
+  loadDaily(); refThumb(); renderAll();
+}
+function newPractice(img, name) {
+  const seed = (Math.random() * 1e9) | 0, sc = SCENES[seed % SCENES.length];
+  const showRef = S ? !!S.showRef : false;
+  S = { mode: 'practice', name: name || sc.name, orig: img || drawScene(sc, seed), scr: makeScramble(rng(seed)), sl: zeros(), guesses: [], done: false, won: false, showRef };
+  work.a = null; refThumb(); renderAll();
+}
+function setMode(m) { if (S && S.mode === m) return; work.a = null; m === 'daily' ? newDaily() : newPractice(); }
+function refThumb() {
+  const c = $('refCanvas'), o = S.orig; c.width = o.width; c.height = o.height; c.getContext('2d').putImageData(o, 0, 0);
+}
+function key() { return 'editle-daily-' + S.no; }
+function saveDaily() {
+  if (!S || S.mode !== 'daily') return;
+  try { localStorage.setItem(key(), JSON.stringify({ sl: S.sl, guesses: S.guesses.map(g => g.sl) })); } catch (e) {}
+}
+function loadDaily() {
+  try {
+    const raw = localStorage.getItem(key()); if (!raw) return;
+    const d = JSON.parse(raw);
+    for (const sl of d.guesses || []) {
+      const tiles = judge(sl); S.guesses.push({ sl, tiles, score: matchScore(S.orig, eff(sl)) });
+      S.won = tiles.every(t => t.state === 'hit'); S.done = S.won || S.guesses.length >= MAX_EDITS;
+    }
+    if (d.sl) S.sl = { ...zeros(), ...d.sl };
+  } catch (e) {}
+}
+
+/* ---------- uploads ---------- */
+$('upload').addEventListener('change', e => {
+  const f = e.target.files && e.target.files[0]; if (!f) return;
+  const url = URL.createObjectURL(f), img = new Image();
+  img.onload = () => {
+    let w = img.naturalWidth, h = img.naturalHeight;
+    const sc = Math.min(1, 1000 / Math.max(w, h), Math.sqrt(600000 / (w * h)));
+    w = Math.round(w * sc); h = Math.round(h * sc);
+    const c = document.createElement('canvas'); c.width = w; c.height = h;
+    const x = c.getContext('2d'); x.drawImage(img, 0, 0, w, h);
+    URL.revokeObjectURL(url);
+    newPractice(x.getImageData(0, 0, w, h), f.name.replace(/\.[^.]+$/, '').slice(0, 40) || 'Your photo');
+    toast('Your photo is scrambled. Fix it.');
+  };
+  img.onerror = () => { URL.revokeObjectURL(url); toast('That file could not be opened as an image. Try a JPEG or PNG.'); };
+  img.src = url; e.target.value = '';
+});
+
+/* ---------- wiring ---------- */
+buildSliders();
+$('submitBtn').onclick = submit;
+$('resetBtn').onclick = () => { S.sl = zeros(); syncSliders(); schedule(); saveDaily(); };
+$('modeDaily').onclick = () => setMode('daily');
+$('modePractice').onclick = () => setMode('practice');
+$('newBtn').onclick = () => newPractice();
+$('showRef').onchange = e => { S.showRef = e.target.checked; renderAll(); };
+$('compare').addEventListener('input', schedule);
+const hold = on => { if (S && !S.done) { holding = on; schedule(); } };
+const hb = $('holdBtn');
+hb.addEventListener('pointerdown', e => { e.preventDefault(); hold(true); });
+['pointerup', 'pointerleave', 'pointercancel'].forEach(t => hb.addEventListener(t, () => hold(false)));
+hb.addEventListener('keydown', e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); hold(true); } });
+hb.addEventListener('keyup', () => hold(false));
+// drag on the print to move the compare divider after the round
+view.addEventListener('pointermove', e => {
+  if (!S || !S.done || !(e.buttons & 1)) return;
+  const r = view.getBoundingClientRect(); $('compare').value = Math.round(Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * 100); schedule();
+});
+view.addEventListener('pointerdown', e => { if (S && S.done) { view.setPointerCapture(e.pointerId); view.dispatchEvent(new PointerEvent('pointermove', e)); } });
+document.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && !e.repeat && !(e.target instanceof HTMLButtonElement) && e.target.tagName !== 'TEXTAREA') submit();
+});
+
+window.__editle = { matchScore, judge: () => judge(S.sl), state: () => S, eff };
+newDaily();
+})();
+</script>
