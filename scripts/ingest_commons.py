@@ -207,6 +207,43 @@ def fetch_camera_info(ids: list[str]) -> dict[str, dict[str, str]]:
     return out
 
 
+def fetch_hires(items: list[dict], out_dir: str, width: int, delay: float) -> int:
+    """Downloads a larger version of each photo for zooming. Returns how many were added.
+
+    Commons only renders a fixed set of widths (1920 and 3840 above 1280); other widths come
+    back as the next size up. A photo whose original is barely larger than the base is skipped.
+    """
+    os.makedirs(out_dir, exist_ok=True)
+    added = 0
+    for i in range(0, len(items), 50):
+        batch = {m["id"]: m for m in items[i:i + 50]}
+        params = {
+            "action": "query", "format": "json", "formatversion": "2", "maxlag": "5",
+            "pageids": "|".join(batch), "prop": "imageinfo", "iiprop": "url|size", "iiurlwidth": str(width),
+        }
+        data = fetch(API + "?" + urllib.parse.urlencode(params))
+        for page in data.get("query", {}).get("pages", []):
+            m = batch.get(str(page.get("pageid")))
+            ii = (page.get("imageinfo") or [{}])[0]
+            if not m or not ii.get("thumburl"):
+                continue
+            w, h = ii.get("thumbwidth", 0), ii.get("thumbheight", 0)
+            if w < (m.get("width") or THUMB_WIDTH) * 1.3 or w > width:
+                m["hires"] = None  # nothing usefully larger at this width
+                continue
+            dest = os.path.join(out_dir, m["id"] + ".jpg")
+            if not os.path.exists(dest):
+                blob = fetch(ii["thumburl"], binary=True)
+                with open(dest + ".part", "wb") as f:
+                    f.write(blob)
+                os.replace(dest + ".part", dest)
+                time.sleep(delay)
+            m["hires"] = {"width": w, "height": h, "url": ii["thumburl"]}
+            added += 1
+            print(f"  + {w}x{h}  {m['title'][:60]}")
+    return added
+
+
 def load_manifest(path: str) -> dict[str, dict]:
     if not os.path.exists(path):
         return {}
@@ -271,6 +308,8 @@ def main() -> int:
     ap.add_argument("--licenses", default="public-domain,cc0,cc-by,cc-by-sa",
                     help="allowed license kinds, comma-separated")
     ap.add_argument("--delay", type=float, default=1.0, help="seconds between downloads (default 1)")
+    ap.add_argument("--hires", type=int, default=0, metavar="WIDTH",
+                    help="also download a larger version of every photo for zooming, e.g. 1920 (default off)")
     args = ap.parse_args()
 
     volume = "/".join(args.out.split("/")[:3])  # e.g. /Volumes/external_ssd
@@ -345,6 +384,15 @@ def main() -> int:
         for m in todo:
             m["exif"] = found.get(m["id"], {})
         save_manifest(manifest_path, items)
+
+    if args.hires:
+        todo = [m for m in items.values() if m.get("status") != "rejected"
+                and ("hires" not in m or (m["hires"] and "url" not in m["hires"]))]
+        if todo:
+            print(f"\nDownloading {args.hires}px versions of {len(todo)} photos")
+            n = fetch_hires(todo, os.path.join(args.out, "hires"), args.hires, args.delay)
+            save_manifest(manifest_path, items)
+            print(f"  {n} added, {len(todo) - n} have no larger version")
 
     write_contact_sheet(args.out, items)
     flagged = sum(1 for m in items.values() if m.get("flags"))

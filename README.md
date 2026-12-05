@@ -22,7 +22,9 @@ domain, CC0, CC BY or CC BY-SA. They are stored on the external SSD, not in the 
    ```bash
    EDITLE_UA="editle-ingest/0.1 (your site or email)" python3 scripts/ingest_commons.py --per-category 40
    ```
-   Add `--category "Featured pictures of ..."` to pull from other categories.
+   Add `--category "Featured pictures of ..."` to pull from other categories. Add
+   `--hires 1920` to also keep a 1920px copy of every photo in `photos/hires` and record
+   its Commons address for zooming (Commons renders 1920 and 3840 above 1280, nothing between).
 2. **Review** them: open `/Volumes/external_ssd/editle/photos/contact.html`. Photos that
    are likely unfair are flagged (dark, very saturated, little colour, no neutral,
    clipped) and sorted last; the flags are hints from rough colour statistics. Approve
@@ -50,6 +52,7 @@ are offered under the same license. Say so on the site's about page.
 | `src/renderer.ts` | WebGL shader that applies the edit to the photo |
 | `src/pipeline.ts` | The same colour maths in JS, used for the match score |
 | `src/zoom.ts` | Click, drag, pinch and wheel zoom on the photo |
+| `src/styles.css` | The look: film-strip header, step-wedge logo, engraved slider scales |
 | `src/storage.ts` | Daily progress and stats in the browser |
 | `src/main.ts` | The game UI |
 | `scripts/ingest_commons.py` | Pulls photos and credits from Wikimedia Commons |
@@ -81,6 +84,15 @@ The dev server serves photos straight from the SSD. A build copies in only the p
 listed in `schedule.json` and `pool.json` and writes to `/Volumes/external_ssd/editle/dist`
 (set `EDITLE_PHOTOS` / `EDITLE_OUT` to override). Photos are cached for a year, so never
 reuse a photo id for a different image. Puzzle files are revalidated on every load.
+
+**High-res for zoom.** The game plays on the 1280px photos. The first time a player zooms,
+it fetches the 1920px version straight from Wikimedia Commons (the address is in the
+schedule) and swaps it in; if that fails the 1280px one stays. The 1920px copies on the SSD
+are not deployed: with them the upload would pass Vercel's 100 MB limit for CLI deploys on
+the free plan.
+
+**Fonts** (Barlow, Barlow Condensed, IBM Plex Mono; all SIL Open Font License) are bundled
+from npm, so the site makes no requests to a font service.
 
 Later, moving photos to object storage (Vercel Blob or Cloudflare R2) would let Vercel
 build straight from GitHub on every push.

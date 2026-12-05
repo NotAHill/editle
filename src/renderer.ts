@@ -88,6 +88,9 @@ export class Renderer {
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, src);
   }
 
+  /** The widest image this device can hold as one texture. */
+  get maxTextureSize(): number { return this.gl.getParameter(this.gl.MAX_TEXTURE_SIZE) as number; }
+
   /** Shows a window onto the photo: `x`, `y` are its left and top edge (0–1), `zoom` its magnification. */
   setView(x: number, y: number, zoom: number): void {
     const span = 1 / zoom;

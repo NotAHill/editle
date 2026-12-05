@@ -6,23 +6,22 @@
   <title>edit.le</title>
   <meta name="description" content="A daily photo-editing puzzle. Fix a scrambled edit with four sliders in five tries.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+  <meta name="theme-color" content="#0d0d0d">
 </head>
 <body>
-<div class="app">
-  <header class="top">
+<header class="top">
+  <div class="top-in">
     <div class="brand">
-      <h1 class="wordmark">edit<span class="dot" aria-hidden="true"></span>le</h1>
+      <h1 class="wordmark"><svg viewBox="0 0 172 34" role="img" aria-label="edit.le" xmlns="http://www.w3.org/2000/svg"><g font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-weight="700" font-size="25"><rect x="2" y="2" width="24" height="30" fill="#2a2a2a"/><text x="14" y="25" text-anchor="middle" fill="#f3f2ee">e</text><rect x="26" y="2" width="24" height="30" fill="#474747"/><text x="38" y="25" text-anchor="middle" fill="#f3f2ee">d</text><rect x="50" y="2" width="24" height="30" fill="#676767"/><text x="62" y="25" text-anchor="middle" fill="#f3f2ee">i</text><rect x="74" y="2" width="24" height="30" fill="#8a8a8a"/><text x="86" y="25" text-anchor="middle" fill="#f3f2ee">t</text><rect x="98" y="2" width="24" height="30" fill="#adadad"/><circle cx="110" cy="22" r="3.8" fill="#d93f26"/><rect x="122" y="2" width="24" height="30" fill="#d0d0cd"/><text x="134" y="25" text-anchor="middle" fill="#161616">l</text><rect x="146" y="2" width="24" height="30" fill="#f3f2ee"/><text x="158" y="25" text-anchor="middle" fill="#161616">e</text></g></svg></h1>
       <span class="meta" id="meta">Loading…</span>
     </div>
     <div class="seg" role="group" aria-label="Mode">
       <button type="button" id="modeDaily" aria-pressed="true">Daily</button>
       <button type="button" id="modePractice" aria-pressed="false">Practice</button>
     </div>
-  </header>
-
+  </div>
+</header>
+<div class="app">
   <details class="howto" id="howto">
     <summary>How to play</summary>
     <p>Someone scrambled this photo's edit. <strong>Drag the sliders until it looks right</strong>, then submit. A <span id="goalPct">90</span>% match or better solves it, and you get five edits. After each edit, every slider gets a hint tile: green is spot on, amber is close, grey is far off. The arrow says which way to move.</p>

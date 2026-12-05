@@ -89,6 +89,8 @@ def main() -> int:
         entry = {**{k: m.get(k, "") for k in PUBLIC_FIELDS}, "src": f"/photos/{m['id']}.jpg"}
         if m.get("exif"):
             entry["exif"] = m["exif"]  # camera, lens and settings, where the file has them
+        if (m.get("hires") or {}).get("url"):
+            entry["hires"] = m["hires"]["url"]  # larger version on Commons, loaded when the player zooms
         public.append(entry)
 
     launch = dt.date.fromisoformat(args.launch)

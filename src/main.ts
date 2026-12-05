@@ -1,3 +1,10 @@
+import '@fontsource/barlow/latin-400.css';
+import '@fontsource/barlow/latin-500.css';
+import '@fontsource/barlow/latin-600.css';
+import '@fontsource/barlow-condensed/latin-600.css';
+import '@fontsource/barlow-condensed/latin-700.css';
+import '@fontsource/ibm-plex-mono/latin-400.css';
+import '@fontsource/ibm-plex-mono/latin-500.css';
 import './styles.css';
 import { PARAMS, MAX_EDITS, WIN_MATCH, type Key, type Params, type Tile, zeros, eff, judge, isWin, fmt, randomScramble } from './params';
 import { Renderer } from './renderer';
@@ -15,6 +22,8 @@ interface Photo {
   licenseUrl?: string;
   sourceUrl?: string;
   /** Camera, lens and settings from the file's EXIF. Any field can be missing. */
+  /** A larger version for zooming, served by Wikimedia Commons. */
+  hires?: string;
   exif?: { camera?: string; lens?: string; focal?: string; aperture?: string; shutter?: string; iso?: string };
 }
 interface Puzzle { no: number; date: string; photo: Photo; scramble: Params }
@@ -39,6 +48,8 @@ const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getEleme
 const view = $<HTMLCanvasElement>('view');
 let renderer: Renderer;
 let zoom: Zoom;
+/** Whether the larger version of the current photo has been fetched for zooming. */
+let detail: 'none' | 'loading' | 'ready' = 'none';
 let S: State | null = null;
 let schedule: Schedule | null = null;
 let pool: Photo[] = [];
@@ -63,10 +74,11 @@ function todayNo(launch: string): number {
   return Math.max(1, Math.round((t.getTime() - localDate(launch).getTime()) / 864e5) + 1);
 }
 
-function loadImage(src: string): Promise<HTMLImageElement> {
+function loadImage(src: string, crossOrigin = false): Promise<HTMLImageElement> {
   return new Promise((resolve, reject) => {
     const img = new Image();
     img.decoding = 'async';
+    if (crossOrigin) img.crossOrigin = 'anonymous'; // needed to use another site's image as a texture
     img.onload = () => resolve(img);
     img.onerror = () => reject(new Error(`Could not load ${src}`));
     img.src = src;
@@ -83,6 +95,7 @@ async function begin(mode: Mode, no: number, photo: Photo, scr: Params): Promise
   const w = img.naturalWidth, h = img.naturalHeight;
   renderer.setImage(img, w, h);
   zoom.reset();
+  detail = 'none';
   $<HTMLImageElement>('refImg').src = photo.src;
   S = { mode, no, photo, sample: sampleImage(img, w, h), scr, sl: zeros(), guesses: [], done: false, won: false, fresh: false };
   if (mode === 'daily') restoreDaily();
@@ -139,6 +152,7 @@ function buildSliders(): void {
       <label for="s-${p.key}">${p.label}</label>
       <output id="o-${p.key}" for="s-${p.key}">0</output>
       <div class="track"><input class="dev" type="range" id="s-${p.key}" min="${p.min}" max="${p.max}" step="${p.step}" value="0" style="--grad:${p.grad}"></div>
+      <div class="scale" aria-hidden="true"><span>−${Math.abs(p.min)}</span><span>0</span><span>+${p.max}</span></div>
       <span class="chip" id="c-${p.key}" hidden></span>
     </div>`).join('');
   for (const p of PARAMS) {
@@ -268,9 +282,10 @@ function renderAll(): void {
   const daily = S.mode === 'daily';
   $('modeDaily').setAttribute('aria-pressed', String(daily));
   $('modePractice').setAttribute('aria-pressed', String(!daily));
-  $('meta').textContent = daily
-    ? `Daily #${S.no} · ${new Date().toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' })}`
-    : 'Practice · unlimited';
+  // The header reads like the edge of a film strip: frame number, then the date.
+  $('meta').innerHTML = daily
+    ? `<b class="frame">${S.no}</b><span>${new Date().toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' })}</span>`
+    : '<b class="frame">∞</b><span>Practice roll</span>';
   $('count').textContent = S.done ? (S.won ? `Solved in ${S.guesses.length}` : 'Out of edits') : `Edit ${S.guesses.length + 1} of ${MAX_EDITS} · ${WIN_MATCH}% solves it`;
   $<HTMLButtonElement>('submitBtn').disabled = S.done;
   $<HTMLButtonElement>('resetBtn').disabled = S.done;
@@ -455,6 +470,7 @@ function wire(): void {
   const zoomBtn = $('zoomBtn');
   zoom = new Zoom(view, v => {
     renderer.setView(v.x, v.y, v.zoom);
+    if (v.zoom > 1) loadDetail();
     zoomBtn.textContent = zoom.zoomed ? `Zoom out (${v.zoom.toFixed(1)}×)` : 'Zoom in';
     zoomBtn.setAttribute('aria-pressed', String(zoom.zoomed));
     schedule_draw();
@@ -477,6 +493,24 @@ function wire(): void {
   howto.addEventListener('toggle', () => { if (!howto.open) setFlag('seenHowto'); });
 }
 
+/**
+ * Swaps in the larger version of the photo the first time the player zooms. The match score
+ * keeps using the standard version, so this only changes how sharp the zoom looks.
+ */
+function loadDetail(): void {
+  const url = S?.photo.hires;
+  if (!url || detail !== 'none') return;
+  detail = 'loading';
+  const token = loadToken;
+  loadImage(url, true).then(img => {
+    if (token !== loadToken) return; // the player has moved on to another photo
+    if (Math.max(img.naturalWidth, img.naturalHeight) > renderer.maxTextureSize) return;
+    renderer.setImage(img, img.naturalWidth, img.naturalHeight);
+    detail = 'ready';
+    draw(); // straight away: resizing the canvas cleared it
+  }).catch(() => { /* no larger version reachable: the standard one stays */ });
+}
+
 function closeHowto(): void {
   $<HTMLDetailsElement>('howto').open = false;
   setFlag('seenHowto');
@@ -491,4 +525,4 @@ try {
 }
 
 // Handy in the browser console while tuning.
-Object.assign(window, { __editle: { state: () => S, view: () => zoom.get() } });
+Object.assign(window, { __editle: { state: () => S, view: () => zoom.get(), detail: () => detail } });
