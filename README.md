@@ -2,8 +2,14 @@
 
 A daily photo-editing puzzle. Each day everyone gets the same photo with a scrambled
 edit. Players fix it with four sliders (exposure, contrast, temperature, saturation)
-in five tries. A 90% match to the original solves it. Each try shows the match score
-and a green, amber or grey hint tile per slider.
+in five tries. A 90% match to the original solves it. Each try shows the match score and
+a green, amber or grey tile per slider (spot on, close, far off).
+
+Hints are off by default. With the Hints switch on, each tile also gets an arrow for which
+way to move, each slider says how it is off ("too dark"), and the shared result is marked
+with a 💡. A result is marked once those hints have been on screen while the puzzle was
+still open, and turning hints off again does not remove the mark. When the round ends the
+arrows are shown either way.
 
 ## Run it
 

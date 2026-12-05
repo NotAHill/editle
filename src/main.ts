@@ -42,6 +42,8 @@ interface State {
   done: boolean;
   won: boolean;
   fresh: boolean;
+  /** Direction hints were on screen while the puzzle was still open. Shared results then carry a 💡. */
+  hinted: boolean;
 }
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -53,6 +55,8 @@ let detail: 'none' | 'loading' | 'ready' = 'none';
 let S: State | null = null;
 let schedule: Schedule | null = null;
 let pool: Photo[] = [];
+/** Hints are off unless the player turns them on. The choice is remembered. */
+let hintsOn = getFlag('hints');
 let showRef = false;
 let holding = false;
 let raf = 0;
@@ -97,7 +101,7 @@ async function begin(mode: Mode, no: number, photo: Photo, scr: Params): Promise
   zoom.reset();
   detail = 'none';
   $<HTMLImageElement>('refImg').src = photo.src;
-  S = { mode, no, photo, sample: sampleImage(img, w, h), scr, sl: zeros(), guesses: [], done: false, won: false, fresh: false };
+  S = { mode, no, photo, sample: sampleImage(img, w, h), scr, sl: zeros(), guesses: [], done: false, won: false, fresh: false, hinted: false };
   if (mode === 'daily') restoreDaily();
   $('loading').hidden = true;
   renderAll();
@@ -138,11 +142,13 @@ function restoreDaily(): void {
     S.done = S.won || S.guesses.length >= MAX_EDITS;
   }
   if (p.sl) S.sl = { ...zeros(), ...p.sl };
+  // Saves from before hints became optional: hints were always shown after each edit that left the puzzle open.
+  S.hinted = p.hinted ?? p.guesses.length > (S.done ? 1 : 0);
 }
 function saveDaily(recorded?: boolean): void {
   if (!S || S.mode !== 'daily') return;
   const prev = loadProgress(S.no);
-  saveProgress(S.no, { sl: S.sl, guesses: S.guesses.map(g => g.sl), recorded: recorded ?? prev?.recorded });
+  saveProgress(S.no, { sl: S.sl, guesses: S.guesses.map(g => g.sl), recorded: recorded ?? prev?.recorded, hinted: S.hinted });
 }
 
 /* ---------- sliders ---------- */
@@ -199,6 +205,8 @@ function positionDivider(split: number): void {
 /* ---------- rendering the UI ---------- */
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 
+const CLOSENESS = { hit: 'spot on', near: 'close', far: 'far off' } as const;
+
 /** A slider value as shown on a tile: signed, no unit. */
 const tileValue = (p: (typeof PARAMS)[number], v: number): string => fmt(p, v).replace(/ [A-Za-z]+$/, '');
 
@@ -214,6 +222,11 @@ function renderBoard(): void {
     const pop = S.fresh && r === S.guesses.length - 1;
     const tiles = PARAMS.map((p, i) => {
       const t = g.tiles[i];
+      if (!hintsShown()) {
+        // Hints off: the colour says how close the slider is, but not which way to move it.
+        const plain = `${p.label} ${fmt(p, g.sl[p.key])}: ${CLOSENESS[t.state]}`;
+        return `<span class="tile ${t.state} plain${pop ? ' pop' : ''}" style="animation-delay:${i * 90}ms" title="${plain}" aria-label="${plain}"><small>${tileValue(p, g.sl[p.key])}</small></span>`;
+      }
       const label = `${p.label} ${fmt(p, g.sl[p.key])}: ${t.hint}`;
       return `<span class="tile ${t.state}${pop ? ' pop' : ''}" style="animation-delay:${i * 90}ms" title="${label}" aria-label="${label}"><b>${t.arrow}</b><small>${tileValue(p, g.sl[p.key])}</small></span>`;
     }).join('');
@@ -244,7 +257,7 @@ function renderChips(): void {
   const last = S.guesses[S.guesses.length - 1];
   PARAMS.forEach((p, i) => {
     const c = $('c-' + p.key);
-    if (!last || S!.done) { c.hidden = true; return; }
+    if (!last || S!.done || !hintsOn) { c.hidden = true; return; }
     const t = last.tiles[i];
     c.hidden = false;
     c.className = 'chip ' + t.state;
@@ -277,16 +290,27 @@ function renderCredit(): void {
   el.append(gear);
 }
 
+/** Whether the tiles show which way each slider is off. Once the round is over they always do. */
+const hintsShown = (): boolean => !!S && (S.done || hintsOn);
+
 function renderAll(): void {
   if (!S) return;
   const daily = S.mode === 'daily';
+  // Direction hints on screen with the puzzle still open: this result counts as played with hints from here on.
+  if (hintsOn && !S.done && S.guesses.length > 0 && !S.hinted) { S.hinted = true; saveDaily(); }
+  const hb = $('hintsBtn');
+  hb.setAttribute('aria-checked', String(hintsOn));
+  $('hintsNote').textContent = hintsOn
+    ? 'Arrows and notes say which way to move each slider. Your result gets a 💡.'
+    : 'Tiles show how close each slider is, not which way to move it.';
+  $('arrowHint').hidden = !hintsShown();
   $('modeDaily').setAttribute('aria-pressed', String(daily));
   $('modePractice').setAttribute('aria-pressed', String(!daily));
   // The header reads like the edge of a film strip: frame number, then the date.
   $('meta').innerHTML = daily
     ? `<b class="frame">${S.no}</b><span>${new Date().toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' })}</span>`
     : '<b class="frame">∞</b><span>Practice roll</span>';
-  $('count').textContent = S.done ? (S.won ? `Solved in ${S.guesses.length}` : 'Out of edits') : `Edit ${S.guesses.length + 1} of ${MAX_EDITS} · ${WIN_MATCH}% solves it`;
+  $('count').textContent = S.done ? (S.won ? `Solved in ${S.guesses.length}${S.hinted ? ' with hints' : ''}` : 'Out of edits') : `Edit ${S.guesses.length + 1} of ${MAX_EDITS} · ${WIN_MATCH}% solves it`;
   $<HTMLButtonElement>('submitBtn').disabled = S.done;
   $<HTMLButtonElement>('resetBtn').disabled = S.done;
   $('holdBtn').hidden = S.done;
@@ -340,6 +364,7 @@ const SITE_URL = 'https://edit-le.vercel.app';
 
 // The shared result reads like a contact sheet: a histogram of the match score per edit,
 // then one row per slider with a dot per edit. It never shows which way a slider was off.
+// A 💡 after the score means the player had hints on while playing.
 const SHARE_BARS = '▁▂▃▄▅▆▇█';
 const SHARE_ICON: Record<Key, string> = { exposure: '☀️', contrast: '🌗', temp: '🌡️', sat: '🎨' };
 const SHARE_DOT = { hit: '🟢', near: '🟡', far: '⚪' } as const;
@@ -357,7 +382,7 @@ function shareText(): string {
   const head = S.mode === 'daily' ? `edit.le #${S.no}` : 'edit.le practice';
   const rows = PARAMS.map((p, i) => `${SHARE_ICON[p.key]} ${guesses.map(g => SHARE_DOT[g.tiles[i].state]).join('')}`);
   return [
-    `📷 ${head} · ${S.won ? guesses.length : 'X'}/${MAX_EDITS}`,
+    `📷 ${head} · ${S.won ? guesses.length : 'X'}/${MAX_EDITS}${S.hinted ? ' 💡' : ''}`,
     `${guesses.map(g => shareBar(g.score)).join('')} ${last.score}% match`,
     ...rows,
     SITE_URL,
@@ -447,6 +472,13 @@ function wire(): void {
   $('modePractice').onclick = () => setMode('practice');
   $('newBtn').onclick = () => startPractice().catch(showError);
   $<HTMLInputElement>('showRef').onchange = e => { showRef = (e.target as HTMLInputElement).checked; renderAll(); };
+  $('hintsBtn').onclick = () => {
+    hintsOn = !hintsOn;
+    setFlag('hints', hintsOn);
+    const marks = hintsOn && !!S && !S.done && S.guesses.length > 0 && !S.hinted;
+    renderAll();
+    toast(hintsOn ? (marks ? 'Hints on. This result now carries a 💡.' : 'Hints on') : 'Hints off');
+  };
   $('compare').addEventListener('input', schedule_draw);
   $('board').addEventListener('click', ev => {
     const row = (ev.target as HTMLElement).closest<HTMLElement>('[data-row]');
@@ -525,4 +557,4 @@ try {
 }
 
 // Handy in the browser console while tuning.
-Object.assign(window, { __editle: { state: () => S, view: () => zoom.get(), detail: () => detail } });
+Object.assign(window, { __editle: { state: () => S, view: () => zoom.get(), detail: () => detail, hints: () => hintsOn } });

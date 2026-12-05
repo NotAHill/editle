@@ -14,7 +14,13 @@ function write(key: string, value: unknown): void {
   try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* storage unavailable */ }
 }
 
-export interface Progress { sl: Params; guesses: Params[]; recorded?: boolean }
+export interface Progress {
+  sl: Params;
+  guesses: Params[];
+  recorded?: boolean;
+  /** The player saw direction hints while this puzzle was still open. Missing in saves from before hints became optional. */
+  hinted?: boolean;
+}
 
 export const loadProgress = (no: number) => read<Progress>(`editle:daily:${no}`);
 export const saveProgress = (no: number, p: Progress) => write(`editle:daily:${no}`, p);
@@ -52,6 +58,6 @@ export function recordResult(no: number, won: boolean, edits: number): Stats {
   return s;
 }
 
-/** One-off flags, such as having seen the instructions. */
+/** Simple on/off settings, such as having seen the instructions or playing with hints. */
 export const getFlag = (name: string): boolean => read<boolean>(`editle:flag:${name}`) === true;
-export const setFlag = (name: string): void => write(`editle:flag:${name}`, true);
+export const setFlag = (name: string, on = true): void => write(`editle:flag:${name}`, on);
