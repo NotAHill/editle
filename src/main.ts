@@ -347,7 +347,7 @@ function renderResult(): void {
     <div class="bigscore"><b>${last.score}%</b> match to the original</div>
     <ul class="breakdown">${rows}</ul>
     ${stats}
-    <textarea class="share" id="shareText" rows="${PARAMS.length + 3}" readonly aria-label="Your result to share"></textarea>
+    <textarea class="share" id="shareText" rows="${S.guesses.length + 3}" readonly aria-label="Your result to share"></textarea>
     <div class="actions">
       <button type="button" class="btn primary" id="copyBtn">Copy result</button>
       <button type="button" class="btn" id="nextBtn">${S.mode === 'practice' ? 'New photo' : 'Practice'}</button>
@@ -362,29 +362,20 @@ function renderResult(): void {
 /** Where shared results point people. */
 const SITE_URL = 'https://edit-le.vercel.app';
 
-// The shared result reads like a contact sheet: a histogram of the match score per edit,
-// then one row per slider with a dot per edit. It never shows which way a slider was off.
+// The shared result reads top to bottom: a row of slider icons, then one row per edit with a
+// dot per slider and that edit's match score. It never shows which way a slider was off.
 // A 💡 after the score means the player had hints on while playing.
-const SHARE_BARS = '▁▂▃▄▅▆▇█';
 const SHARE_ICON: Record<Key, string> = { exposure: '☀️', contrast: '🌗', temp: '🌡️', sat: '🎨' };
 const SHARE_DOT = { hit: '🟢', near: '🟡', far: '⚪' } as const;
-
-/** A full bar means the edit reached the win line. */
-function shareBar(score: number): string {
-  if (score >= WIN_MATCH) return SHARE_BARS[7];
-  return SHARE_BARS[Math.max(0, Math.min(6, Math.floor((score / WIN_MATCH) * 7)))];
-}
 
 function shareText(): string {
   if (!S) return '';
   const guesses = S.guesses;
-  const last = guesses[guesses.length - 1];
   const head = S.mode === 'daily' ? `edit.le #${S.no}` : 'edit.le practice';
-  const rows = PARAMS.map((p, i) => `${SHARE_ICON[p.key]} ${guesses.map(g => SHARE_DOT[g.tiles[i].state]).join('')}`);
   return [
     `📷 ${head} · ${S.won ? guesses.length : 'X'}/${MAX_EDITS}${S.hinted ? ' 💡' : ''}`,
-    `${guesses.map(g => shareBar(g.score)).join('')} ${last.score}% match`,
-    ...rows,
+    PARAMS.map(p => SHARE_ICON[p.key]).join(''),
+    ...guesses.map(g => `${g.tiles.map(t => SHARE_DOT[t.state]).join('')} ${g.score}%`),
     SITE_URL,
   ].join('\n');
 }
